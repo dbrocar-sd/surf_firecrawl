@@ -1,0 +1,16 @@
+credits,error,markdown_chars,n_extracted,n_kept,ok,seconds,source_key,url
+5,,16684,9,9,True,10.24,usa_surfing,https://www.usasurfing.org/events/current
+5,,71006,19,6,True,20.54,wsa,https://www.surfwsa.org/schedule-1
+5,,8407,10,6,True,4.98,surfsignup_wsa,https://wsa.surfsignup.com/events
+5,,6936,8,7,True,5.36,nssa,https://www.nssa.org/newsmanager/templates/?a=289&z=19
+5,,31122,11,0,True,11.68,wsl,https://www.worldsurfleague.com/events?year=2026&all=1
+5,,56640,4,0,True,8.39,doheny_longboard,https://www.dohenylongboard.org/events
+5,,7817,6,2,True,8.52,scholastic,https://www.surfsss.org/los-angeles-santa-barbara-high-school-contests
+5,,7611,5,2,True,5.53,scholastic,https://www.surfsss.org/los-angeles-santa-barbara-middle-school-contests
+5,,7930,6,3,True,6.94,scholastic,https://www.surfsss.org/orange-county-high-school-contests
+0,,0,0,0,False,150.09,scholastic,https://www.surfsss.org/orange-county-middle-school-contests
+5,,10157,15,9,True,15.31,scholastic,https://www.surfsss.org/san-diego-high-school-contests
+5,,8011,5,3,True,7.54,scholastic,https://www.surfsss.org/san-diego-middle-school-contests
+5,,7862,5,2,True,5.65,scholastic,https://www.surfsss.org/ventura-morro-bay-high-school-contests
+5,,14809,3,3,True,5.16,scholastic,https://www.surfsss.org/high-school-state-championship-information
+5,,12498,1,1,True,3.99,scholastic,https://www.surfsss.org/middle-school-state-championship-information

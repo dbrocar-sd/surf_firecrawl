@@ -1,4 +1,4 @@
-"""Firecrawl adapter: mapping, guards and HTTP handling, all offline (no credits)."""
+"""Firecrawl extractor: mapping, guards and HTTP handling, all offline (no credits)."""
 
 from __future__ import annotations
 
@@ -7,8 +7,8 @@ from datetime import date
 
 import httpx
 
-from app.crawler.adapters import firecrawl_extract as fx
-from app.crawler.adapters.firecrawl_extract import (
+from surf_firecrawl import extract as fx
+from surf_firecrawl.extract import (
     ExtractedEvent,
     FirecrawlAdapter,
     FirecrawlSource,
@@ -57,19 +57,20 @@ def test_grounded_tolerates_stitched_lines_and_mangled_spacing():
     assert not is_grounded("Stop #3, 9th Street Huntington Beach - Sat, Feb 20, 2027 6:00 AM", page)
 
 
-def test_maps_to_candidate_event():
+def test_maps_to_surf_event():
     [c] = FirecrawlAdapter(today=TODAY).to_candidates(_page(_ev()))
-    assert (c.event_name, c.date, c.date_end, c.state) == (
+    assert (c.event_name, c.start_date, c.end_date, c.state) == (
         "9th Street, Huntington Beach", "2026-10-10", "2026-10-11", "CA")
     assert c.location == "9th Street, Huntington Beach, CA"
-    assert c.sources[0].url.endswith("/9th-street-huntington-beach")
-    assert c.status == "scheduled" and c.raw_metadata["grounded"] is True
+    assert c.source_url.endswith("/9th-street-huntington-beach")
+    assert c.source_key == "surfsignup_wsa" and c.sanctioning_body == "WSA"
+    assert c.status == "scheduled" and c.grounded is True
 
 
 def test_ungrounded_event_goes_to_review():
     [c] = FirecrawlAdapter(today=TODAY).to_candidates(
         _page(_ev(event_name="Made Up Classic", evidence="Made Up Classic at Malibu Dec 1 2026")))
-    assert c.status == "needs_review" and c.confidence_score < 0.5
+    assert c.status == "needs_review" and c.confidence < 0.5
 
 
 def test_guards_drop_bad_rows():

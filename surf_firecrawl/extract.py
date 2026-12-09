@@ -1,15 +1,14 @@
-"""Firecrawl LLM-extraction adapter (experimental, opt-in).
+"""Firecrawl AI-extraction scraper for surf-contest listings.
 
 Instead of a hand-written BeautifulSoup parser per site, this adapter sends each
 source page to Firecrawl's ``/v2/scrape`` endpoint with a JSON schema. Firecrawl
 renders the page (JavaScript included), turns it into markdown, and an LLM fills
 the schema. One schema + one short prompt covers every source.
 
-Why it exists: the 2026-10-01 crawler audit (docs/audit/crawler-2026-10-01)
-found that most field errors came from parsers breaking when a site changed its
-markup or date format. This adapter is the "LLM extraction" arm of an A/B test
-against the existing adapters (see scripts/firecrawl_compare.py and
-notebooks/firecrawl_vs_bs4.ipynb).
+Why it exists: an October 2026 audit of the team's hand-written crawler found that
+most field errors came from parsers breaking when a site changed its markup or
+date format. This is the "AI extraction" arm of an A/B test against those
+scrapers (see scripts/run_comparison.py and notebooks/firecrawl_vs_bs4.ipynb).
 
 Guards against the main LLM risk (made-up data):
   * every event must carry an ``evidence`` quote; we check that the quote really
@@ -19,8 +18,7 @@ Guards against the main LLM risk (made-up data):
     the page (the prompt forbids guessing years).
   * state must be a real two-letter US code; non-competitions are dropped.
 
-It is NOT in ``ALL_ADAPTERS``, so ``python run.py --discover`` is unchanged.
-It only runs when ``FIRECRAWL_API_KEY`` is set and you call it explicitly.
+It only calls Firecrawl when ``FIRECRAWL_API_KEY`` is set.
 
 Cost: Firecrawl bills 1 credit per page plus 4 for JSON mode (5 per page).
 The default source list is 15 pages = about 75 credits per full run.
@@ -42,8 +40,7 @@ from typing import Any
 import httpx
 from pydantic import BaseModel, Field
 
-from .base import CandidateDivision, CandidateEvent, CandidateSource, SourceAdapter
-from .wsa import is_current, pacific_today
+from .models import SurfEvent, not_over, today_pacific
 
 log = logging.getLogger(__name__)
 
@@ -191,14 +188,14 @@ def _location(ev: ExtractedEvent) -> str | None:
     return loc or None
 
 
-def _divisions(text: str | None) -> list[CandidateDivision]:
+def _divisions(text: str | None) -> list[str]:
     t = (text or "").lower()
-    divs: list[CandidateDivision] = []
+    divs: list[str] = []
     if "longboard" in t:
-        divs.append(CandidateDivision("Open", "all", "longboard"))
+        divs.append("longboard")
     if re.search(r"\b(women|girls|wahine)\b", t):
-        divs.append(CandidateDivision("Open", "women", "shortboard"))
-    return divs or [CandidateDivision()]
+        divs.append("women")
+    return divs
 
 
 # ---------------------------------------------------------------------------
@@ -217,9 +214,8 @@ class PageResult:
     error: str | None = None
 
 
-class FirecrawlAdapter(SourceAdapter):
+class FirecrawlAdapter:
     name = "firecrawl"
-    discovery_tier = 1
     TIMEOUT = httpx.Timeout(150.0, connect=15.0)
 
     def __init__(
@@ -231,7 +227,7 @@ class FirecrawlAdapter(SourceAdapter):
     ) -> None:
         self.sources = sources if sources is not None else DEFAULT_SOURCES
         self.api_key = api_key or os.environ.get("FIRECRAWL_API_KEY", "")
-        self.today = today or pacific_today()
+        self.today = today or today_pacific()
         self.raw_dir = Path(raw_dir) if raw_dir else None
         self.page_results: list[PageResult] = []
 
@@ -280,7 +276,7 @@ class FirecrawlAdapter(SourceAdapter):
         slug = re.sub(r"[^a-z0-9]+", "-", src.url.lower().split("//", 1)[-1]).strip("-")[:90]
         (self.raw_dir / f"{slug}.json").write_text(json.dumps(body, indent=1), encoding="utf-8")
 
-    async def fetch(self) -> list[CandidateEvent]:
+    async def fetch(self) -> list[SurfEvent]:
         if not self.api_key:
             log.warning("FIRECRAWL_API_KEY not set; Firecrawl adapter skipped")
             return []
@@ -293,14 +289,14 @@ class FirecrawlAdapter(SourceAdapter):
                     return await self._scrape(client, src)
 
             self.page_results = list(await asyncio.gather(*(one(s) for s in self.sources)))
-        out: list[CandidateEvent] = []
+        out: list[SurfEvent] = []
         for page in self.page_results:
             out.extend(self.to_candidates(page))
         return out
 
     # -- mapping (pure, unit-tested) ----------------------------------------
-    def to_candidates(self, page: PageResult) -> list[CandidateEvent]:
-        out: list[CandidateEvent] = []
+    def to_candidates(self, page: PageResult) -> list[SurfEvent]:
+        out: list[SurfEvent] = []
         seen: set[tuple] = set()
         for ev in page.events:
             if not ev.is_competition or not ev.event_name.strip():
@@ -309,7 +305,7 @@ class FirecrawlAdapter(SourceAdapter):
             end = _iso(ev.end_date) or start
             if not start or end < start:
                 continue
-            if not is_current(end, self.today):
+            if not not_over(end, self.today):
                 continue
             state = (ev.state or "").upper().strip()
             if state and state not in US_STATE_CODES:
@@ -321,28 +317,24 @@ class FirecrawlAdapter(SourceAdapter):
             grounded = is_grounded(ev.evidence, page.markdown)
             url = ev.event_url if ev.event_url and ev.event_url.startswith("http") else page.source.url
             out.append(
-                CandidateEvent(
+                SurfEvent(
                     event_name=ev.event_name.strip(),
+                    start_date=start,
+                    end_date=end,
+                    source_url=url,
+                    listing_url=page.source.url,
+                    source_key=page.source.key,
                     sanctioning_body=page.source.sanctioning_body,
-                    organizer_name=page.source.organizer or page.source.sanctioning_body,
-                    date=start,
-                    date_end=end,
+                    organizer=page.source.organizer or page.source.sanctioning_body,
                     location=_location(ev),
                     state=state or None,
                     registration_url=ev.registration_url,
-                    event_scope=page.source.scope,
-                    status="scheduled" if grounded else "needs_review",
-                    discovery_tier=1,
-                    confidence_score=0.75 if grounded else 0.4,
+                    scope=page.source.scope,
                     divisions=_divisions(ev.divisions_text),
-                    sources=[CandidateSource(url=url, source_type="official")],
-                    raw_metadata={
-                        "extractor": "firecrawl",
-                        "source_key": page.source.key,
-                        "listing_url": page.source.url,
-                        "evidence": ev.evidence,
-                        "grounded": grounded,
-                    },
+                    status="scheduled" if grounded else "needs_review",
+                    confidence=0.75 if grounded else 0.4,
+                    grounded=grounded,
+                    evidence=ev.evidence,
                 )
             )
         return out

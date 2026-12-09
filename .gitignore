@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+.venv/
+.DS_Store
+
+# Full Firecrawl responses hold copies of other websites' pages: keep them local, not public
+data/firecrawl_runs/*/raw/

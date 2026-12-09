@@ -1,0 +1,88 @@
+extractor,source_key,event_name,date,date_end,location,state,status,confidence_score,source_url,grounded,evidence
+firecrawl,usa_surfing,Prime East Series Stop 3,2027-01-30,2027-01-31,"Ponce Inlet, FL",FL,scheduled,0.75,https://www.usasurfing.org/event/prime-east-series-stop-3,True,"Prime East Series Stop 3
+
+01/30/27-01/31/27
+
+Ponce Inlet, FL"
+firecrawl,usa_surfing,Prime West Series Stop 3,2027-02-06,2027-02-07,"Huntington Beach, CA",CA,scheduled,0.75,https://www.usasurfing.org/event/prime-west-series-stop-3,True,"Prime West Series Stop 3
+
+2/06/27-2/07/27
+
+Huntington Beach, CA"
+firecrawl,usa_surfing,Prime West Series Stop 4,2027-03-06,2027-03-07,"Oceanside, CA",CA,scheduled,0.75,https://www.usasurfing.org/event/prime-west-series-stop-4,True,"Prime West Series Stop 4
+
+03/06/27-03/07/27
+
+Oceanside, CA"
+firecrawl,usa_surfing,Prime East Series Stop 4,2027-03-20,2027-03-21,"Jacksonville Beach, FL",FL,scheduled,0.75,https://www.usasurfing.org/event/prime-east-series-stop-4,True,"Prime East Series Stop 4
+
+03/20/27-03/21/27
+
+Jacksonville Beach, FL"
+firecrawl,usa_surfing,USA Surfing ISA Junior Team Trials Nomination Route 1 Spring,2027-04-05,2027-04-08,,,scheduled,0.75,https://www.usasurfing.org/event/usa-surfing-isa-junior-team-trials-nomination-route-1-spring,True,"USA Surfing ISA Junior Team Trials Nomination Route 1 Spring
+
+04/05/2027-04/08/2027"
+firecrawl,usa_surfing,World Surfing Games,2027-05-22,2027-05-30,La Bocana & El Sunzal,,scheduled,0.75,https://www.usasurfing.org/event/world-surfing-games-3,True,"World Surfing Games
+
+05/22/27-05/30/27
+
+La Bocana & El Sunzal, El Salvador"
+firecrawl,usa_surfing,USA Surfing Championships,2027-06-05,2027-06-09,"Oceanside North Harbor Jetty, CA",CA,scheduled,0.75,https://www.usasurfing.org/event/usa-surfing-championships,True,"USA Surfing Championships
+
+06/05/27-06/09/27
+
+Oceanside North Harbor Jetty, CA"
+firecrawl,usa_surfing,USA Surfing Junior Championships,2027-06-15,2027-06-19,"Lower Trestles, San Clemente, CA",CA,scheduled,0.75,https://www.usasurfing.org/event/usa-surfing-junior-championships,True,"USA Surfing Junior Championships
+
+06/15/27-06/19/27
+
+Lower Trestles, San Clemente, CA"
+firecrawl,usa_surfing,USA Surfing ISA Junior Team Trials Nomination Route 2 Summer/Fall,2027-06-21,2027-06-24,,,scheduled,0.75,https://www.usasurfing.org/event/usa-surfing-isa-junior-team-trials-nomination-route-2-summer-fall,True,"USA Surfing ISA Junior Team Trials Nomination Route 2 Summer/Fall
+
+06/21/2027-06/24/2027"
+firecrawl,wsa,"Stop #3, 9th Street Huntington Beach",2027-01-02,2027-01-03,"9th Street Huntington Beach, Huntington Beach, CA",CA,scheduled,0.75,https://www.surfwsa.org/schedule-1/stop-3-9th-street-huntington-beach,True,"Stop #3, 9th Street Huntington Beach - Sat, Jan 2, 2027 6:00 AM Sun, Jan 3, 2027 7:00 AM"
+firecrawl,wsa,"Stop #5, T Street San Clemente",2026-12-05,2026-12-06,"T Street San Clemente, San Clemente, CA",CA,scheduled,0.75,https://www.surfwsa.org/schedule-1/stop-3-9th-street-huntington-beach-5pc5p-l5ns5,True,"Stop #5, T Street San Clemente - Sat, Dec 5, 2026 6:00 AM Sun, Dec 6, 2026 6:00 PM"
+firecrawl,wsa,"Stop #6, Oceanside Pier",2027-01-16,2027-01-17,"Oceanside Pier, Oceanside, CA",CA,scheduled,0.75,https://www.surfwsa.org/schedule-1/stop-3-9th-street-huntington-beach-5pc5p-l5ns5-337pj,True,"Stop #6, Oceanside Pier - Sat, Jan 16, 2027 6:00 AM Sun, Jan 17, 2027 6:00 PM"
+firecrawl,wsa,"Stop #7, Huntington Beach Pier",2027-02-13,2027-02-14,"Huntington Beach Pier, Huntington Beach, CA",CA,scheduled,0.75,https://www.surfwsa.org/schedule-1/stop-3-9th-street-huntington-beach-5pc5p-l5ns5-337pj-k2lw6,True,"Stop #7, Huntington Beach Pier - Sat, Feb 13, 2027 6:00 AM Sun, Feb 14, 2027 6:00 PM"
+firecrawl,wsa,"Stop #8, Oceanside South Jetty",2027-03-13,2027-03-14,"Oceanside South Jetty, Oceanside, CA",CA,scheduled,0.75,https://www.surfwsa.org/schedule-1/stop-3-9th-street-huntington-beach-5pc5p-l5ns5-337pj-k2lw6-3l36g,True,"Stop #8, Oceanside South Jetty - Sat, Mar 13, 2027 6:00 AM Sun, Mar 14, 2027 6:00 PM"
+firecrawl,wsa,"Stop #9, Salt Creek Dana Point",2027-04-10,2027-04-11,"Salt Creek Dana Point, Dana Point, CA",CA,scheduled,0.75,https://www.surfwsa.org/schedule-1/stop-3-9th-street-huntington-beach-5pc5p-l5ns5-337pj-k2lw6-3l36g-tcnra,True,"Stop #9, Salt Creek Dana Point - Sat, Apr 10, 2027 6:00 AM Sun, Apr 11, 2027 6:00 PM"
+firecrawl,surfsignup_wsa,"9th Street, Huntington Beach - Rescheduled from October",2027-01-02,2027-01-03,"9th Street, Huntington Beach, Huntington Beach, CA",CA,scheduled,0.75,https://wsa.surfsignup.com/event/9th-street-huntington-beach-rescheduled-from-october,True,"9th Street, Huntington Beach - Rescheduled from OctoberJanuary 02 & 03, 2027"
+firecrawl,surfsignup_wsa,Oceanside Pier,2027-01-16,2027-01-17,"Oceanside Pier, Oceanside, CA",CA,scheduled,0.75,https://wsa.surfsignup.com/event/oceanside-pier-2,True,"Oceanside PierJanuary 16 & 17, 2027"
+firecrawl,surfsignup_wsa,Huntington Beach Pier,2027-02-13,2027-02-14,"Huntington Beach Pier, Huntington Beach, CA",CA,scheduled,0.75,https://wsa.surfsignup.com/event/huntington-beach-pier-1,True,"Huntington Beach PierFebruary 13 & 14, 2027"
+firecrawl,surfsignup_wsa,Oceanside South Jetty,2027-03-13,2027-03-14,"Oceanside South Jetty, Oceanside, CA",CA,scheduled,0.75,https://wsa.surfsignup.com/event/oceanside-south-jetty-2,True,"Oceanside South JettyMarch 13 & 14, 2027"
+firecrawl,surfsignup_wsa,"Salt Creek, Dana Point",2027-04-10,2027-04-11,"Salt Creek, Dana Point, Dana Point, CA",CA,scheduled,0.75,https://wsa.surfsignup.com/event/salt-creek-dana-point-3,True,"Salt Creek, Dana PointApril 10 & 11, 2027"
+firecrawl,surfsignup_wsa,"T-Street, San Clemente",2026-12-05,2026-12-06,"T-Street, San Clemente, San Clemente, CA",CA,scheduled,0.75,https://wsa.surfsignup.com/event/t-street-san-clemente-3,True,"T-Street, San ClementeDecember 05 & 06, 2026"
+firecrawl,nssa,"2027 NSSA College, High School, Middle School State Championships",2027-03-05,2027-03-07,"Seaside Reef, Cardiff by the Sea, CA",CA,scheduled,0.75,https://www.nssa.org/newsmanager/templates/?a=289&z=19,True,"March 5-7 Seaside Reef, Cardiff by the Sea, California"
+firecrawl,nssa,"2027 NSSA East Coast Open, Explorer, Collegiate and Airshow Championships",2027-04-14,2027-04-18,"New Smyrna Beach Inlet, FL",FL,scheduled,0.75,https://www.nssa.org/newsmanager/templates/?a=289&z=19,True,"April 14-18 New Smyrna Beach Inlet, Florida"
+firecrawl,nssa,"2027 NSSA West Coast Open, Explorer and Airshow Championships",2027-05-20,2027-05-23,"Seaside Reef, Cardiff by the Sea, CA",CA,scheduled,0.75,https://www.nssa.org/newsmanager/templates/?a=289&z=19,True,"May 20-23 Seaside Reef, Cardiff by the Sea, California"
+firecrawl,nssa,"2027 NSSA National Interscholastic College, High School and Middle School Championships",2027-06-11,2027-06-13,"Salt Creek, Dana Point, CA",CA,scheduled,0.75,https://www.nssa.org/newsmanager/templates/?a=289&z=19,True,"June 11-13 Salt Creek, Dana Point, California"
+firecrawl,nssa,2027 NSSA National Explorer Championships,2027-06-26,2027-06-28,"Huntington Beach Pier, CA",CA,scheduled,0.75,https://www.nssa.org/newsmanager/templates/?a=289&z=19,True,"June 26-28 Huntington Beach Pier, California"
+firecrawl,nssa,2027 NSSA National Open Championships,2027-06-29,2027-07-03,"Huntington Beach Pier, CA",CA,scheduled,0.75,https://www.nssa.org/newsmanager/templates/?a=289&z=19,True,"June 29-July 3 Huntington Beach Pier, California"
+firecrawl,nssa,2027 NSSA National Airshow Championships,2027-06-29,2027-07-03,"Huntington Beach Pier, CA",CA,scheduled,0.75,https://www.nssa.org/newsmanager/templates/?a=289&z=19,True,"June 29-July 3 Huntington Beach Pier, California"
+firecrawl,scholastic,Los Angeles - Santa Barbara High School: Ventura Fairgrounds,2026-12-13,2026-12-13,"Ventura Fairgrounds, CA",CA,scheduled,0.75,https://www.surfsss.org/los-angeles-santa-barbara-high-school-contests,True,"Sunday | December 13, 2026 | Ventura Fairgrounds"
+firecrawl,scholastic,Los Angeles - Santa Barbara High School: Carpinteria,2027-01-10,2027-01-10,"Carpinteria, CA",CA,scheduled,0.75,https://www.surfsss.org/los-angeles-santa-barbara-high-school-contests,True,"Sunday | January 10, 2027 | Carpinteria"
+firecrawl,scholastic,Los Angeles - Santa Barbara Middle School Divisions 1 & 2 - Contest 4,2026-12-12,2026-12-12,"Ventura Fairgrounds, Ventura, CA",CA,scheduled,0.75,https://www.surfsss.org/los-angeles-santa-barbara-middle-school-contests,True,"Saturday | December 12, 2026 | Ventura Fairgrounds"
+firecrawl,scholastic,Los Angeles - Santa Barbara Middle School Divisions 1 & 2 - Contest 5,2027-01-09,2027-01-09,"Carpinteria, CA",CA,scheduled,0.75,https://www.surfsss.org/los-angeles-santa-barbara-middle-school-contests,True,"Saturday | January 9, 2027 | Carpinteria"
+firecrawl,scholastic,"Orange County High School Contest - Bolsa Chica, Tower 25",2027-01-09,2027-01-09,"Bolsa Chica, Tower 25, CA",CA,scheduled,0.75,https://www.surfsss.org/orange-county-high-school-contests,True,"Saturday | January 9, 2027 | Bolsa Chica, Tower 25"
+firecrawl,scholastic,Orange County High School Contest - San Clemente Pier,2027-01-30,2027-01-30,"San Clemente Pier, San Clemente, CA",CA,scheduled,0.75,https://www.surfsss.org/orange-county-high-school-contests,True,"Saturday | January 30, 2027 | San Clemente Pier"
+firecrawl,scholastic,Orange County High School Contest - San Clemente Pier,2027-02-06,2027-02-06,"San Clemente Pier, San Clemente, CA",CA,scheduled,0.75,https://www.surfsss.org/orange-county-high-school-contests,True,"Saturday | February 6, 2027 | San Clemente Pier"
+firecrawl,scholastic,San Diego High School Divisions 1 & 2 - Contest 3,2026-12-13,2026-12-13,"Oceanside South Jetty, Oceanside, CA",CA,scheduled,0.75,https://www.surfsss.org/san-diego-high-school-contests,True,"Sunday | December 13, 2026 | Oceanside South Jetty"
+firecrawl,scholastic,San Diego High School Divisions 1 & 2 - Contest 4,2027-01-24,2027-01-24,"Avalanche, Ocean Beach, CA",CA,scheduled,0.75,https://www.surfsss.org/san-diego-high-school-contests,True,"Sunday | January 24, 2027 | Avalanche, Ocean Beach"
+firecrawl,scholastic,San Diego High School Divisions 1 & 2 - Contest 5,2027-02-28,2027-02-28,"Oceanside South Pier, Oceanside, CA",CA,scheduled,0.75,https://www.surfsss.org/san-diego-high-school-contests,True,"Sunday | February 28, 2027 | Oceanside South Pier"
+firecrawl,scholastic,San Diego High School Divisions 3 & 4 - Contest 3,2027-01-09,2027-01-09,"Army Navy Academy, Carlsbad, CA",CA,scheduled,0.75,https://www.surfsss.org/san-diego-high-school-contests,True,"Saturday | January 9, 2027 | Army Navy Academy"
+firecrawl,scholastic,San Diego High School Divisions 3 & 4 - Contest 4,2027-02-06,2027-02-06,"South Ponto, Carlsbad, CA",CA,scheduled,0.75,https://www.surfsss.org/san-diego-high-school-contests,True,"Saturday | February 6, 2027 | South Ponto, Carlsbad"
+firecrawl,scholastic,San Diego High School Divisions 3 & 4 - Contest 5,2027-02-20,2027-02-20,"Army Navy Academy, Carlsbad, CA",CA,scheduled,0.75,https://www.surfsss.org/san-diego-high-school-contests,True,"Saturday | February 20, 2027 | Army Navy Academy"
+firecrawl,scholastic,San Diego High School Division 5 - Contest 3,2027-01-10,2027-01-10,"Army Navy Academy, Carlsbad, CA",CA,scheduled,0.75,https://www.surfsss.org/san-diego-high-school-contests,True,"Sunday | January 10, 2027 | Army Navy Academy"
+firecrawl,scholastic,San Diego High School Division 5 - Contest 4,2027-02-07,2027-02-07,"South Ponto, Carlsbad, CA",CA,scheduled,0.75,https://www.surfsss.org/san-diego-high-school-contests,True,"Sunday | February 7, 2027 | South Ponto, Carlsbad"
+firecrawl,scholastic,San Diego High School Division 5 - Contest 5,2027-02-21,2027-02-21,"Army Navy Academy, Carlsbad, CA",CA,scheduled,0.75,https://www.surfsss.org/san-diego-high-school-contests,True,"Sunday | February 21, 2027 | Army Navy Academy"
+firecrawl,scholastic,San Diego Middle School Divisions 1 & 2 Contest #3,2027-01-30,2027-01-30,"Oceanside South Pier, Oceanside, CA",CA,scheduled,0.75,https://www.surfsss.org/san-diego-middle-school-contests,True,"Saturday | January 30, 2027 | Oceanside South Pier"
+firecrawl,scholastic,San Diego Middle School Divisions 1 & 2 Contest #4,2027-01-31,2027-01-31,"Oceanside South Pier, Oceanside, CA",CA,scheduled,0.75,https://www.surfsss.org/san-diego-middle-school-contests,True,"Sunday | January 31, 2027 | Oceanside South Pier"
+firecrawl,scholastic,San Diego Middle School Divisions 1 & 2 Contest #5,2027-03-06,2027-03-06,"La Jolla Shores, La Jolla, CA",CA,scheduled,0.75,https://www.surfsss.org/san-diego-middle-school-contests,True,"Saturday | March 6, 2027 | La Jolla Shores"
+firecrawl,scholastic,Ventura - Morro Bay High School Contest #4,2026-12-06,2026-12-06,"Carpinteria, CA",CA,scheduled,0.75,https://www.surfsss.org/ventura-morro-bay-high-school-contests,True,"Sunday | December 6, 2026 | Carpinteria"
+firecrawl,scholastic,Ventura - Morro Bay High School Contest #5,2027-01-24,2027-01-24,"Ventura Fairgrounds, CA",CA,scheduled,0.75,https://www.surfsss.org/ventura-morro-bay-high-school-contests,True,"Sunday | January 24, 2027 | Ventura Fairgrounds"
+firecrawl,scholastic,2027 High School State Championship - Team Championships – Coastal Section,2027-03-20,2027-03-20,"Oceanside Harbor South Jetty, Oceanside, CA",CA,scheduled,0.75,https://www.surfsss.org/high-school-state-championship-information,True,March 20 - Team Championships – Coastal Section
+firecrawl,scholastic,2027 High School State Championship - Team Championships – Inland Section,2027-03-21,2027-03-21,"Oceanside Harbor South Jetty, Oceanside, CA",CA,scheduled,0.75,https://www.surfsss.org/high-school-state-championship-information,True,March 21 - Team Championships – Inland Section
+firecrawl,scholastic,2027 High School State Championship - Individual Championships,2027-03-22,2027-03-22,"Oceanside Harbor South Jetty, Oceanside, CA",CA,scheduled,0.75,https://www.surfsss.org/high-school-state-championship-information,True,March 22 - Individual Championships
+firecrawl,scholastic,2027 Middle School State Championship,2027-04-24,2027-04-25,"9th Street, Huntington Beach, Huntington Beach, CA",CA,scheduled,0.75,https://www.surfsss.org/middle-school-state-championship-information,True,"Saturday, April 24, 2027
+Sunday, April 25, 2027
+9th Street, Huntington Beach California"
