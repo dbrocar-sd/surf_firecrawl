@@ -30,6 +30,22 @@ Notable cases:
 
 Full analysis, tables and charts: [`notebooks/firecrawl_vs_bs4.ipynb`](notebooks/firecrawl_vs_bs4.ipynb).
 
+## Where the events are
+
+![Map of surf contests found by each tool](docs/event_map.png)
+
+Most contests are on the Southern California coast between Huntington Beach and Oceanside, and the two
+tools agree on almost all of them. The events only one tool found:
+- **Hand-written scrapers only:** the WSL Pipe Masters and its trials on Oahu, and 3 Scholastic Surf Series
+  contests (Oceanside, Ventura).
+- **Firecrawl only:** 4 Scholastic contests (Oceanside, San Clemente), mostly the state championships split
+  into separate events; the NSSA National Airshow Championships in Huntington Beach, which shares dates and
+  venue with the Open Championships; and the World Surfing Games in El Salvador, outside the US.
+
+For an interactive version (click a dot to see its events), download
+[`docs/event_map.html`](docs/event_map.html) and open it in a browser. Venue positions are
+hand-entered approximations in [`data/venues.csv`](data/venues.csv).
+
 ## What's in this repo
 
 | Path | Purpose |
@@ -38,9 +54,12 @@ Full analysis, tables and charts: [`notebooks/firecrawl_vs_bs4.ipynb`](notebooks
 | `surf_firecrawl/models.py` | The event format and date helpers. |
 | `surf_firecrawl/compare.py` | Pairs up events from the two tools and scores agreement. |
 | `scripts/run_comparison.py` | Runs Firecrawl and compares it with the hand-written scrapers' output. |
+| `scripts/make_maps.py` | Draws the event maps in `docs/` from a run's results. |
+| `surf_firecrawl/maps.py` | Matches event locations to venues and draws the maps. |
+| `data/venues.csv` | Approximate coordinates of each surf venue, hand-entered. |
 | `notebooks/firecrawl_vs_bs4.ipynb` | The analysis: coverage, agreement, made-up-data check, cost, hand-checked accuracy, charts. |
 | `data/firecrawl_runs/2026-12-07-full/` | Saved results of the comparison run (CSV). |
-| `tests/` | 13 offline tests with a fake API, so no credits are used. Run `pytest`. |
+| `tests/` | 16 offline tests with a fake API, so no credits are used. Run `pytest`. |
 
 ## How the Firecrawl scraper works
 

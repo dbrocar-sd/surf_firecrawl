@@ -4,3 +4,7 @@ pydantic>=2
 pandas
 matplotlib
 pytest
+folium
+# optional, only for regenerating docs/event_map.png:
+# basemap
+# basemap-data-hires
