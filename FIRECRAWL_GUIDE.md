@@ -60,36 +60,3 @@ invents March 1; the quote check alone does not catch it).
 To use it in the real pipeline later (agree with your partner first), add
 `FirecrawlAdapter` to `ALL_ADAPTERS` in `app/crawler/adapters/__init__.py`, or
 better, only for the sources where it wins the comparison.
-
-## Credits
-
-| Action | Credits |
-|---|---|
-| Scrape one page (markdown) | 1 |
-| Scrape + JSON extraction | 5 (1 + 4) |
-| Full comparison run (15 pages) | ~75 |
-
-Check balance: dashboard at firecrawl.dev, or `firecrawl credit-usage` with the CLI.
-
-## Course fit (for the slides and Q&A)
-
-- **Lecture link:** BeautifulSoup = static HTML + your own rules; Selenium = browser for JS
-  pages. Firecrawl does the browser rendering on its servers and replaces hand-written rules
-  with an LLM + schema. Syllabus outcome: "integrating Python with external applications / APIs".
-- **Ethics (lecture slide 7):** only public event listings are scraped, at low volume (once a
-  day, 2 concurrent requests). Check each site's robots.txt and terms and say so on a slide.
-- **Original contribution:** a measured A/B test with a hand-labeled ground truth, a
-  hallucination guard, and a cost model, rather than "we used a tool".
-- **Academic honesty:** the syllabus requires citing AI tools. Firecrawl's extraction uses an
-  LLM, and this code was drafted with Claude; say so in the acknowledgments. The rubric also asks
-  each partner to state their % code contribution; this arm is a clean, separable piece of it.
-
-## Likely Q&A
-
-- *How do you know Firecrawl didn't make events up?* Grounding check + hand-labeled sample (notebook §5, §7).
-- *Why not use Firecrawl everywhere?* Cost and determinism; where a site has a JSON feed
-  (WSA, Doheny `?format=json`), a 20-line parser is free, fast and exact.
-- *What happens when a site redesigns?* BS4 parsers break silently (see the audit); the
-  Firecrawl schema usually keeps working. That's the main argument for it.
-- *Is the LLM output reproducible?* Not perfectly; raw responses are saved in `raw/` so every
-  number in the slides can be traced to a saved response.
