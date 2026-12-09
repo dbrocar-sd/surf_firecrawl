@@ -16,7 +16,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_f9729c39524db68e4edb8d6a29643599 {
+                #map_e9e20d852644276277313f2439ec9661 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -259,14 +259,14 @@
     
     <div style='position:fixed;top:10px;left:50px;z-index:9999;background:white;padding:8px 12px;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,.3);font:14px/1.35 system-ui,sans-serif'><b>Surf contests found by each tool</b><br><span style='font-size:12px;color:#555'>58 events from the 2026-12-07 run &middot; 2 had no usable location &middot; venue positions are approximate. Zoom out for Florida and Hawaii.</span></div>
     
-            <div class="folium-map" id="map_f9729c39524db68e4edb8d6a29643599" ></div>
+            <div class="folium-map" id="map_e9e20d852644276277313f2439ec9661" ></div>
         
 </body>
 <script>
     
     
-            var map_f9729c39524db68e4edb8d6a29643599 = L.map(
-                "map_f9729c39524db68e4edb8d6a29643599",
+            var map_e9e20d852644276277313f2439ec9661 = L.map(
+                "map_e9e20d852644276277313f2439ec9661",
                 {
                     center: [33.35, -117.75],
                     crs: L.CRS.EPSG3857,
@@ -278,20 +278,20 @@
 
                 }
             );
-            L.control.scale().addTo(map_f9729c39524db68e4edb8d6a29643599);
+            L.control.scale().addTo(map_e9e20d852644276277313f2439ec9661);
 
             
 
         
     
-            var tile_layer_1c88c4c7689649bb8627dfb087f1b8d1 = L.tileLayer(
-                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+            var tile_layer_64a2c8b817bef4d18f9e54472c481d30 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
-  "maxZoom": 19,
-  "maxNativeZoom": 19,
+  "maxZoom": 16,
+  "maxNativeZoom": 16,
   "noWrap": false,
-  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "attribution": "Tiles \u0026copy; Esri \u0026mdash; Esri, HERE, Garmin, \u0026copy; OpenStreetMap contributors",
   "subdomains": "abc",
   "detectRetina": false,
   "tms": false,
@@ -301,39 +301,56 @@
             );
         
     
-            tile_layer_1c88c4c7689649bb8627dfb087f1b8d1.addTo(map_f9729c39524db68e4edb8d6a29643599);
+            tile_layer_64a2c8b817bef4d18f9e54472c481d30.addTo(map_e9e20d852644276277313f2439ec9661);
         
     
-            var feature_group_640c6ed366c7a4c9977215a6caa286c9 = L.featureGroup(
+            var tile_layer_43acce1e1a97c25e155d1febd0631ba5 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri \u0026mdash; Source: Esri, Maxar, Earthstar Geographics",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            var feature_group_4fcfac66a14c3cc5994fa0bd555aaa22 = L.featureGroup(
                 {
 }
             );
         
     
-            var circle_marker_32b8464977cad66cdd7a7ab3d73cf8ce = L.circleMarker(
+            var circle_marker_082eca8b13a7b3630aeb0c87f4789d3c = L.circleMarker(
                 [33.659, -118.0075],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.621023553303061, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_03ad370d5941f202c88177e15bc133d2 = L.popup({
+        var popup_662ed75fd2e95880aae646c09d83feaa = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_34af5a69508c926cd36330e4a22a6be7 = $(`<div id="html_34af5a69508c926cd36330e4a22a6be7" style="width: 100.0%; height: 100.0%;"><b>9th Street, Huntington Beach</b><br>Both tools: 3 event(s)<ul style='padding-left:16px'><li>WSA Championship Tour: 9th Street, Huntington Beach &middot; 2027-01-02 <span style='color:#666'>(WSA)</span></li><li>WSA Championship Tour: 9th Street, Huntington Beach - Rescheduled from October &middot; 2027-01-02 <span style='color:#666'>(WSA (SurfSignup))</span></li><li>SSS Middle School State Championships &middot; 2027-04-24 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
-                popup_03ad370d5941f202c88177e15bc133d2.setContent(html_34af5a69508c926cd36330e4a22a6be7);
+                var html_953609302dc82a76a1b73120cc997793 = $(`<div id="html_953609302dc82a76a1b73120cc997793" style="width: 100.0%; height: 100.0%;"><b>9th Street, Huntington Beach</b><br>Both tools: 3 event(s)<ul style='padding-left:16px'><li>WSA Championship Tour: 9th Street, Huntington Beach &middot; 2027-01-02 <span style='color:#666'>(WSA)</span></li><li>WSA Championship Tour: 9th Street, Huntington Beach - Rescheduled from October &middot; 2027-01-02 <span style='color:#666'>(WSA (SurfSignup))</span></li><li>SSS Middle School State Championships &middot; 2027-04-24 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
+                popup_662ed75fd2e95880aae646c09d83feaa.setContent(html_953609302dc82a76a1b73120cc997793);
             
         
 
-        circle_marker_32b8464977cad66cdd7a7ab3d73cf8ce.bindPopup(popup_03ad370d5941f202c88177e15bc133d2)
+        circle_marker_082eca8b13a7b3630aeb0c87f4789d3c.bindPopup(popup_662ed75fd2e95880aae646c09d83feaa)
         ;
 
         
     
     
-            circle_marker_32b8464977cad66cdd7a7ab3d73cf8ce.bindTooltip(
+            circle_marker_082eca8b13a7b3630aeb0c87f4789d3c.bindTooltip(
                 `<div>
                      9th Street, Huntington Beach: 3 (both tools)
                  </div>`,
@@ -343,30 +360,30 @@
             );
         
     
-            var circle_marker_c6acdf14f55869ce0908f57d7894202d = L.circleMarker(
+            var circle_marker_30a548921e3f4ac569365c54015dcbdf = L.circleMarker(
                 [33.1535, -117.3485],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.8, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_1e133a5a62a6cf25c0c1239a40193583 = L.popup({
+        var popup_06b5942e09702bd6d389245415dfc028 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_94da6c2d2768895c44e92edb292989fd = $(`<div id="html_94da6c2d2768895c44e92edb292989fd" style="width: 100.0%; height: 100.0%;"><b>Army Navy Academy, Carlsbad</b><br>Both tools: 4 event(s)<ul style='padding-left:16px'><li>SSS San Diego HS Contest D3&amp;4 (2027-01-09) &middot; 2027-01-09 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS San Diego HS Contest D5 (2027-01-10) &middot; 2027-01-10 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS San Diego HS Contest D3&amp;4 (2027-02-20) &middot; 2027-02-20 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS San Diego HS Contest D5 (2027-02-21) &middot; 2027-02-21 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
-                popup_1e133a5a62a6cf25c0c1239a40193583.setContent(html_94da6c2d2768895c44e92edb292989fd);
+                var html_b82eb6ff393b7d53b00978db878832dc = $(`<div id="html_b82eb6ff393b7d53b00978db878832dc" style="width: 100.0%; height: 100.0%;"><b>Army Navy Academy, Carlsbad</b><br>Both tools: 4 event(s)<ul style='padding-left:16px'><li>SSS San Diego HS Contest D3&amp;4 (2027-01-09) &middot; 2027-01-09 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS San Diego HS Contest D5 (2027-01-10) &middot; 2027-01-10 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS San Diego HS Contest D3&amp;4 (2027-02-20) &middot; 2027-02-20 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS San Diego HS Contest D5 (2027-02-21) &middot; 2027-02-21 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
+                popup_06b5942e09702bd6d389245415dfc028.setContent(html_b82eb6ff393b7d53b00978db878832dc);
             
         
 
-        circle_marker_c6acdf14f55869ce0908f57d7894202d.bindPopup(popup_1e133a5a62a6cf25c0c1239a40193583)
+        circle_marker_30a548921e3f4ac569365c54015dcbdf.bindPopup(popup_06b5942e09702bd6d389245415dfc028)
         ;
 
         
     
     
-            circle_marker_c6acdf14f55869ce0908f57d7894202d.bindTooltip(
+            circle_marker_30a548921e3f4ac569365c54015dcbdf.bindTooltip(
                 `<div>
                      Army Navy Academy, Carlsbad: 4 (both tools)
                  </div>`,
@@ -376,30 +393,30 @@
             );
         
     
-            var circle_marker_76b7ff852e63dd45d17e473877903ca7 = L.circleMarker(
+            var circle_marker_96f4e6aabb0d92a45cbfdd024f52b320 = L.circleMarker(
                 [32.749, -117.255],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_ceb1f4f813e331989206fdd5f7bcc296 = L.popup({
+        var popup_6654dc8a0570e49f725c4aa0dbeff0e5 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_0609d9a6c4aa2dfa7267397da165efd0 = $(`<div id="html_0609d9a6c4aa2dfa7267397da165efd0" style="width: 100.0%; height: 100.0%;"><b>Avalanche, Ocean Beach (San Diego)</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>SSS San Diego HS Contest D1&amp;2 (2027-01-24) &middot; 2027-01-24 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
-                popup_ceb1f4f813e331989206fdd5f7bcc296.setContent(html_0609d9a6c4aa2dfa7267397da165efd0);
+                var html_59140b7040562e3f2a15b85a81b6ce09 = $(`<div id="html_59140b7040562e3f2a15b85a81b6ce09" style="width: 100.0%; height: 100.0%;"><b>Avalanche, Ocean Beach (San Diego)</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>SSS San Diego HS Contest D1&amp;2 (2027-01-24) &middot; 2027-01-24 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
+                popup_6654dc8a0570e49f725c4aa0dbeff0e5.setContent(html_59140b7040562e3f2a15b85a81b6ce09);
             
         
 
-        circle_marker_76b7ff852e63dd45d17e473877903ca7.bindPopup(popup_ceb1f4f813e331989206fdd5f7bcc296)
+        circle_marker_96f4e6aabb0d92a45cbfdd024f52b320.bindPopup(popup_6654dc8a0570e49f725c4aa0dbeff0e5)
         ;
 
         
     
     
-            circle_marker_76b7ff852e63dd45d17e473877903ca7.bindTooltip(
+            circle_marker_96f4e6aabb0d92a45cbfdd024f52b320.bindTooltip(
                 `<div>
                      Avalanche, Ocean Beach (San Diego): 1 (both tools)
                  </div>`,
@@ -409,30 +426,30 @@
             );
         
     
-            var circle_marker_7cc3f80908bdf28eea2a08eeb82d5685 = L.circleMarker(
+            var circle_marker_a72e3d429e34e9799d1b8aee1358f45c = L.circleMarker(
                 [33.7, -118.05],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_a303cfcfe21787f5c6afd5bc5b952f97 = L.popup({
+        var popup_d61ea2a143f2f0bd8931f1025bfbcac1 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_4e8bca46591c15a12d8ad79c73d5488a = $(`<div id="html_4e8bca46591c15a12d8ad79c73d5488a" style="width: 100.0%; height: 100.0%;"><b>Bolsa Chica, Huntington Beach</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>SSS Orange County HS Contest (2027-01-09) &middot; 2027-01-09 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
-                popup_a303cfcfe21787f5c6afd5bc5b952f97.setContent(html_4e8bca46591c15a12d8ad79c73d5488a);
+                var html_1cca2f5222be26b166c2409bac442dea = $(`<div id="html_1cca2f5222be26b166c2409bac442dea" style="width: 100.0%; height: 100.0%;"><b>Bolsa Chica, Huntington Beach</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>SSS Orange County HS Contest (2027-01-09) &middot; 2027-01-09 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
+                popup_d61ea2a143f2f0bd8931f1025bfbcac1.setContent(html_1cca2f5222be26b166c2409bac442dea);
             
         
 
-        circle_marker_7cc3f80908bdf28eea2a08eeb82d5685.bindPopup(popup_a303cfcfe21787f5c6afd5bc5b952f97)
+        circle_marker_a72e3d429e34e9799d1b8aee1358f45c.bindPopup(popup_d61ea2a143f2f0bd8931f1025bfbcac1)
         ;
 
         
     
     
-            circle_marker_7cc3f80908bdf28eea2a08eeb82d5685.bindTooltip(
+            circle_marker_a72e3d429e34e9799d1b8aee1358f45c.bindTooltip(
                 `<div>
                      Bolsa Chica, Huntington Beach: 1 (both tools)
                  </div>`,
@@ -442,30 +459,30 @@
             );
         
     
-            var circle_marker_81ca6c210fef3441a86e24e27573eff9 = L.circleMarker(
+            var circle_marker_7028f2c4880ff817a309c1f2760e323c = L.circleMarker(
                 [34.392, -119.523],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.621023553303061, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_2665184cd093b1335d9699803ad8354f = L.popup({
+        var popup_5296f8b5341590418aaceee445e0ccfb = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_6e41d20e5db8666617a6c50be6f21ba4 = $(`<div id="html_6e41d20e5db8666617a6c50be6f21ba4" style="width: 100.0%; height: 100.0%;"><b>Carpinteria</b><br>Both tools: 3 event(s)<ul style='padding-left:16px'><li>SSS Ventura-Morro Bay HS Contest (2026-12-06) &middot; 2026-12-06 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS Los Angeles-Santa Barbara MS Contest D1&amp;2 (2027-01-09) &middot; 2027-01-09 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS Los Angeles-Santa Barbara HS Contest (2027-01-10) &middot; 2027-01-10 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
-                popup_2665184cd093b1335d9699803ad8354f.setContent(html_6e41d20e5db8666617a6c50be6f21ba4);
+                var html_1a47b276f56524f3706d31a0f14e821c = $(`<div id="html_1a47b276f56524f3706d31a0f14e821c" style="width: 100.0%; height: 100.0%;"><b>Carpinteria</b><br>Both tools: 3 event(s)<ul style='padding-left:16px'><li>SSS Ventura-Morro Bay HS Contest (2026-12-06) &middot; 2026-12-06 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS Los Angeles-Santa Barbara MS Contest D1&amp;2 (2027-01-09) &middot; 2027-01-09 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS Los Angeles-Santa Barbara HS Contest (2027-01-10) &middot; 2027-01-10 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
+                popup_5296f8b5341590418aaceee445e0ccfb.setContent(html_1a47b276f56524f3706d31a0f14e821c);
             
         
 
-        circle_marker_81ca6c210fef3441a86e24e27573eff9.bindPopup(popup_2665184cd093b1335d9699803ad8354f)
+        circle_marker_7028f2c4880ff817a309c1f2760e323c.bindPopup(popup_5296f8b5341590418aaceee445e0ccfb)
         ;
 
         
     
     
-            circle_marker_81ca6c210fef3441a86e24e27573eff9.bindTooltip(
+            circle_marker_7028f2c4880ff817a309c1f2760e323c.bindTooltip(
                 `<div>
                      Carpinteria: 3 (both tools)
                  </div>`,
@@ -475,30 +492,30 @@
             );
         
     
-            var circle_marker_797ddd6dc474bb4cff4f53f0b6348da3 = L.circleMarker(
+            var circle_marker_969d078d287fb84902213e5f7262eb94 = L.circleMarker(
                 [33.6556, -118.0031],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_2f7d0a8c6a852603167861d0da87b3ac = L.popup({
+        var popup_fe2fc26025809fa8cb2c3825d5ac8ac5 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_27658f6df69a7050a2dbea418696378d = $(`<div id="html_27658f6df69a7050a2dbea418696378d" style="width: 100.0%; height: 100.0%;"><b>Huntington Beach</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>Prime West Series Stop 3 &middot; 2027-02-06 <span style='color:#666'>(USA Surfing)</span></li></ul></div>`)[0];
-                popup_2f7d0a8c6a852603167861d0da87b3ac.setContent(html_27658f6df69a7050a2dbea418696378d);
+                var html_a3304f8b60ad18eff72f6e3768e3e096 = $(`<div id="html_a3304f8b60ad18eff72f6e3768e3e096" style="width: 100.0%; height: 100.0%;"><b>Huntington Beach</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>Prime West Series Stop 3 &middot; 2027-02-06 <span style='color:#666'>(USA Surfing)</span></li></ul></div>`)[0];
+                popup_fe2fc26025809fa8cb2c3825d5ac8ac5.setContent(html_a3304f8b60ad18eff72f6e3768e3e096);
             
         
 
-        circle_marker_797ddd6dc474bb4cff4f53f0b6348da3.bindPopup(popup_2f7d0a8c6a852603167861d0da87b3ac)
+        circle_marker_969d078d287fb84902213e5f7262eb94.bindPopup(popup_fe2fc26025809fa8cb2c3825d5ac8ac5)
         ;
 
         
     
     
-            circle_marker_797ddd6dc474bb4cff4f53f0b6348da3.bindTooltip(
+            circle_marker_969d078d287fb84902213e5f7262eb94.bindTooltip(
                 `<div>
                      Huntington Beach: 1 (both tools)
                  </div>`,
@@ -508,30 +525,30 @@
             );
         
     
-            var circle_marker_163537e55811dd7401fd6e41a4a6aa6d = L.circleMarker(
+            var circle_marker_a58ff7b6566770a8367867bc8432a0fa = L.circleMarker(
                 [33.6556, -118.0031],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.8, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_bfc410e8ce85083e0fbd63a441bfa183 = L.popup({
+        var popup_c50d8fdc149c4ceef05624d6003ef205 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_db625dd42e7d4a99a739bbb4147bb006 = $(`<div id="html_db625dd42e7d4a99a739bbb4147bb006" style="width: 100.0%; height: 100.0%;"><b>Huntington Beach Pier</b><br>Both tools: 4 event(s)<ul style='padding-left:16px'><li>WSA Championship Tour: Huntington Beach Pier &middot; 2027-02-13 <span style='color:#666'>(WSA)</span></li><li>WSA Championship Tour: Huntington Beach Pier &middot; 2027-02-13 <span style='color:#666'>(WSA (SurfSignup))</span></li><li>2027 NSSA National Explorer Championships &middot; 2027-06-26 <span style='color:#666'>(NSSA)</span></li><li>2027 NSSA National Open and Airshow Championships &middot; 2027-06-29 <span style='color:#666'>(NSSA)</span></li></ul></div>`)[0];
-                popup_bfc410e8ce85083e0fbd63a441bfa183.setContent(html_db625dd42e7d4a99a739bbb4147bb006);
+                var html_e99f3a9be3e9788e1cdc384d5ac4f361 = $(`<div id="html_e99f3a9be3e9788e1cdc384d5ac4f361" style="width: 100.0%; height: 100.0%;"><b>Huntington Beach Pier</b><br>Both tools: 4 event(s)<ul style='padding-left:16px'><li>WSA Championship Tour: Huntington Beach Pier &middot; 2027-02-13 <span style='color:#666'>(WSA)</span></li><li>WSA Championship Tour: Huntington Beach Pier &middot; 2027-02-13 <span style='color:#666'>(WSA (SurfSignup))</span></li><li>2027 NSSA National Explorer Championships &middot; 2027-06-26 <span style='color:#666'>(NSSA)</span></li><li>2027 NSSA National Open and Airshow Championships &middot; 2027-06-29 <span style='color:#666'>(NSSA)</span></li></ul></div>`)[0];
+                popup_c50d8fdc149c4ceef05624d6003ef205.setContent(html_e99f3a9be3e9788e1cdc384d5ac4f361);
             
         
 
-        circle_marker_163537e55811dd7401fd6e41a4a6aa6d.bindPopup(popup_bfc410e8ce85083e0fbd63a441bfa183)
+        circle_marker_a58ff7b6566770a8367867bc8432a0fa.bindPopup(popup_c50d8fdc149c4ceef05624d6003ef205)
         ;
 
         
     
     
-            circle_marker_163537e55811dd7401fd6e41a4a6aa6d.bindTooltip(
+            circle_marker_a58ff7b6566770a8367867bc8432a0fa.bindTooltip(
                 `<div>
                      Huntington Beach Pier: 4 (both tools)
                  </div>`,
@@ -541,30 +558,30 @@
             );
         
     
-            var circle_marker_2f954889d79df5e40cf526359a90f73d = L.circleMarker(
+            var circle_marker_b400d76bb1e83090453d4087eff1da80 = L.circleMarker(
                 [30.2947, -81.3931],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_0b3da0aa3d7c85552fa7487251d4e928 = L.popup({
+        var popup_d28acf437adfad3c2788e84bdda844e2 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_fea039f5ba689739718342cc3615660b = $(`<div id="html_fea039f5ba689739718342cc3615660b" style="width: 100.0%; height: 100.0%;"><b>Jacksonville Beach, FL</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>Prime East Series Stop 4 &middot; 2027-03-20 <span style='color:#666'>(USA Surfing)</span></li></ul></div>`)[0];
-                popup_0b3da0aa3d7c85552fa7487251d4e928.setContent(html_fea039f5ba689739718342cc3615660b);
+                var html_f530b911e792fb01fbb4da445eeeb128 = $(`<div id="html_f530b911e792fb01fbb4da445eeeb128" style="width: 100.0%; height: 100.0%;"><b>Jacksonville Beach, FL</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>Prime East Series Stop 4 &middot; 2027-03-20 <span style='color:#666'>(USA Surfing)</span></li></ul></div>`)[0];
+                popup_d28acf437adfad3c2788e84bdda844e2.setContent(html_f530b911e792fb01fbb4da445eeeb128);
             
         
 
-        circle_marker_2f954889d79df5e40cf526359a90f73d.bindPopup(popup_0b3da0aa3d7c85552fa7487251d4e928)
+        circle_marker_b400d76bb1e83090453d4087eff1da80.bindPopup(popup_d28acf437adfad3c2788e84bdda844e2)
         ;
 
         
     
     
-            circle_marker_2f954889d79df5e40cf526359a90f73d.bindTooltip(
+            circle_marker_b400d76bb1e83090453d4087eff1da80.bindTooltip(
                 `<div>
                      Jacksonville Beach, FL: 1 (both tools)
                  </div>`,
@@ -574,30 +591,30 @@
             );
         
     
-            var circle_marker_5c744a1822286d0f5845cad64af7d8e5 = L.circleMarker(
+            var circle_marker_471bed6958b4a7024fdd86ac85b9684d = L.circleMarker(
                 [32.858, -117.256],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_f98a0afd4695933ac9a9dca70b800abb = L.popup({
+        var popup_461a268b34ad681ee46713888d50c87b = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_7abb1fbcb26af93543cd4fe53f48ca60 = $(`<div id="html_7abb1fbcb26af93543cd4fe53f48ca60" style="width: 100.0%; height: 100.0%;"><b>La Jolla Shores</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>SSS San Diego MS Contest D1&amp;2 (2027-03-06) &middot; 2027-03-06 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
-                popup_f98a0afd4695933ac9a9dca70b800abb.setContent(html_7abb1fbcb26af93543cd4fe53f48ca60);
+                var html_a97b90e78c8d64b7032da24c7015a4b1 = $(`<div id="html_a97b90e78c8d64b7032da24c7015a4b1" style="width: 100.0%; height: 100.0%;"><b>La Jolla Shores</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>SSS San Diego MS Contest D1&amp;2 (2027-03-06) &middot; 2027-03-06 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
+                popup_461a268b34ad681ee46713888d50c87b.setContent(html_a97b90e78c8d64b7032da24c7015a4b1);
             
         
 
-        circle_marker_5c744a1822286d0f5845cad64af7d8e5.bindPopup(popup_f98a0afd4695933ac9a9dca70b800abb)
+        circle_marker_471bed6958b4a7024fdd86ac85b9684d.bindPopup(popup_461a268b34ad681ee46713888d50c87b)
         ;
 
         
     
     
-            circle_marker_5c744a1822286d0f5845cad64af7d8e5.bindTooltip(
+            circle_marker_471bed6958b4a7024fdd86ac85b9684d.bindTooltip(
                 `<div>
                      La Jolla Shores: 1 (both tools)
                  </div>`,
@@ -607,30 +624,30 @@
             );
         
     
-            var circle_marker_1f877357d7fa0bc5c2ab40afcb480992 = L.circleMarker(
+            var circle_marker_5adf10c523ee478c139eaa4549ea83ea = L.circleMarker(
                 [33.383, -117.589],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_7560448692597962b8acc19af8da9fd7 = L.popup({
+        var popup_830fb433eb454caf9b161bc9680bed3f = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_e206c9dda4cab3c8e1d1f79133e77274 = $(`<div id="html_e206c9dda4cab3c8e1d1f79133e77274" style="width: 100.0%; height: 100.0%;"><b>Lower Trestles</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>USA Surfing Junior Championships &middot; 2027-06-15 <span style='color:#666'>(USA Surfing)</span></li></ul></div>`)[0];
-                popup_7560448692597962b8acc19af8da9fd7.setContent(html_e206c9dda4cab3c8e1d1f79133e77274);
+                var html_a90e8383f21ef7ed10eb2d589b76519b = $(`<div id="html_a90e8383f21ef7ed10eb2d589b76519b" style="width: 100.0%; height: 100.0%;"><b>Lower Trestles</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>USA Surfing Junior Championships &middot; 2027-06-15 <span style='color:#666'>(USA Surfing)</span></li></ul></div>`)[0];
+                popup_830fb433eb454caf9b161bc9680bed3f.setContent(html_a90e8383f21ef7ed10eb2d589b76519b);
             
         
 
-        circle_marker_1f877357d7fa0bc5c2ab40afcb480992.bindPopup(popup_7560448692597962b8acc19af8da9fd7)
+        circle_marker_5adf10c523ee478c139eaa4549ea83ea.bindPopup(popup_830fb433eb454caf9b161bc9680bed3f)
         ;
 
         
     
     
-            circle_marker_1f877357d7fa0bc5c2ab40afcb480992.bindTooltip(
+            circle_marker_5adf10c523ee478c139eaa4549ea83ea.bindTooltip(
                 `<div>
                      Lower Trestles: 1 (both tools)
                  </div>`,
@@ -640,30 +657,30 @@
             );
         
     
-            var circle_marker_78e67b5d9e419c81495f04bb58ec4cc5 = L.circleMarker(
+            var circle_marker_bd10a9d68dfce2e672a5e9e50b174e11 = L.circleMarker(
                 [29.065, -80.912],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_be886e17dda1dd639f2c16096a4e0ce8 = L.popup({
+        var popup_35e73c960400780a6fadd8a7b2c1dee5 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_68f0968e9852299ff054d68a9526cb3d = $(`<div id="html_68f0968e9852299ff054d68a9526cb3d" style="width: 100.0%; height: 100.0%;"><b>New Smyrna Beach Inlet, FL</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>2027 NSSA East Coast Open, Explorer, Collegiate and Airshow Championships &middot; 2027-04-14 <span style='color:#666'>(NSSA)</span></li></ul></div>`)[0];
-                popup_be886e17dda1dd639f2c16096a4e0ce8.setContent(html_68f0968e9852299ff054d68a9526cb3d);
+                var html_70d28749dece8a4a43449bc9bc1324eb = $(`<div id="html_70d28749dece8a4a43449bc9bc1324eb" style="width: 100.0%; height: 100.0%;"><b>New Smyrna Beach Inlet, FL</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>2027 NSSA East Coast Open, Explorer, Collegiate and Airshow Championships &middot; 2027-04-14 <span style='color:#666'>(NSSA)</span></li></ul></div>`)[0];
+                popup_35e73c960400780a6fadd8a7b2c1dee5.setContent(html_70d28749dece8a4a43449bc9bc1324eb);
             
         
 
-        circle_marker_78e67b5d9e419c81495f04bb58ec4cc5.bindPopup(popup_be886e17dda1dd639f2c16096a4e0ce8)
+        circle_marker_bd10a9d68dfce2e672a5e9e50b174e11.bindPopup(popup_35e73c960400780a6fadd8a7b2c1dee5)
         ;
 
         
     
     
-            circle_marker_78e67b5d9e419c81495f04bb58ec4cc5.bindTooltip(
+            circle_marker_bd10a9d68dfce2e672a5e9e50b174e11.bindTooltip(
                 `<div>
                      New Smyrna Beach Inlet, FL: 1 (both tools)
                  </div>`,
@@ -673,30 +690,30 @@
             );
         
     
-            var circle_marker_d96a865ef4af33b855dae40d0b681634 = L.circleMarker(
+            var circle_marker_e37cdfe617e8a4335a9205f6eab589fd = L.circleMarker(
                 [33.1935, -117.386],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_959b25c6af8c5d6bf6642b683d8e4e7e = L.popup({
+        var popup_cfc57625ff1fc6c324ffcd50ffedaafb = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_63aebc91822593b9774c3384030cac10 = $(`<div id="html_63aebc91822593b9774c3384030cac10" style="width: 100.0%; height: 100.0%;"><b>Oceanside</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>Prime West Series Stop 4 &middot; 2027-03-06 <span style='color:#666'>(USA Surfing)</span></li></ul></div>`)[0];
-                popup_959b25c6af8c5d6bf6642b683d8e4e7e.setContent(html_63aebc91822593b9774c3384030cac10);
+                var html_17be3296baf9a154569ae45bfc0ef281 = $(`<div id="html_17be3296baf9a154569ae45bfc0ef281" style="width: 100.0%; height: 100.0%;"><b>Oceanside</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>Prime West Series Stop 4 &middot; 2027-03-06 <span style='color:#666'>(USA Surfing)</span></li></ul></div>`)[0];
+                popup_cfc57625ff1fc6c324ffcd50ffedaafb.setContent(html_17be3296baf9a154569ae45bfc0ef281);
             
         
 
-        circle_marker_d96a865ef4af33b855dae40d0b681634.bindPopup(popup_959b25c6af8c5d6bf6642b683d8e4e7e)
+        circle_marker_e37cdfe617e8a4335a9205f6eab589fd.bindPopup(popup_cfc57625ff1fc6c324ffcd50ffedaafb)
         ;
 
         
     
     
-            circle_marker_d96a865ef4af33b855dae40d0b681634.bindTooltip(
+            circle_marker_e37cdfe617e8a4335a9205f6eab589fd.bindTooltip(
                 `<div>
                      Oceanside: 1 (both tools)
                  </div>`,
@@ -706,30 +723,30 @@
             );
         
     
-            var circle_marker_a25d86db820d49542d684daa9db02544 = L.circleMarker(
+            var circle_marker_9de7a2e2a8d5ef0d3ace6489dbd85dfb = L.circleMarker(
                 [33.209, -117.399],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_30cc7545f856d3924fb6b5106ebed2ab = L.popup({
+        var popup_8e21b0014db1cbac3888610dbe70539f = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_1d6cbd1576dab9ae077c55dc245b6d98 = $(`<div id="html_1d6cbd1576dab9ae077c55dc245b6d98" style="width: 100.0%; height: 100.0%;"><b>Oceanside North Harbor Jetty</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>USA Surfing Championships &middot; 2027-06-05 <span style='color:#666'>(USA Surfing)</span></li></ul></div>`)[0];
-                popup_30cc7545f856d3924fb6b5106ebed2ab.setContent(html_1d6cbd1576dab9ae077c55dc245b6d98);
+                var html_7de0a3ad7bdad620d05a1526e07209e9 = $(`<div id="html_7de0a3ad7bdad620d05a1526e07209e9" style="width: 100.0%; height: 100.0%;"><b>Oceanside North Harbor Jetty</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>USA Surfing Championships &middot; 2027-06-05 <span style='color:#666'>(USA Surfing)</span></li></ul></div>`)[0];
+                popup_8e21b0014db1cbac3888610dbe70539f.setContent(html_7de0a3ad7bdad620d05a1526e07209e9);
             
         
 
-        circle_marker_a25d86db820d49542d684daa9db02544.bindPopup(popup_30cc7545f856d3924fb6b5106ebed2ab)
+        circle_marker_9de7a2e2a8d5ef0d3ace6489dbd85dfb.bindPopup(popup_8e21b0014db1cbac3888610dbe70539f)
         ;
 
         
     
     
-            circle_marker_a25d86db820d49542d684daa9db02544.bindTooltip(
+            circle_marker_9de7a2e2a8d5ef0d3ace6489dbd85dfb.bindTooltip(
                 `<div>
                      Oceanside North Harbor Jetty: 1 (both tools)
                  </div>`,
@@ -739,30 +756,30 @@
             );
         
     
-            var circle_marker_bd96a0585f048a4a5fa8364218be0a14 = L.circleMarker(
+            var circle_marker_f6a2822e3ae76d86d6223b1b5812e7fd = L.circleMarker(
                 [33.1935, -117.386],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.8, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_ad470bcb942659813d61e1ed2723b432 = L.popup({
+        var popup_3e5396bb63fb327c2d32c65af085bda0 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_88611da0ddda8e3c890d6c34856d637f = $(`<div id="html_88611da0ddda8e3c890d6c34856d637f" style="width: 100.0%; height: 100.0%;"><b>Oceanside Pier</b><br>Both tools: 4 event(s)<ul style='padding-left:16px'><li>WSA Championship Tour: Oceanside Pier &middot; 2027-01-16 <span style='color:#666'>(WSA)</span></li><li>WSA Championship Tour: Oceanside Pier &middot; 2027-01-16 <span style='color:#666'>(WSA (SurfSignup))</span></li><li>SSS San Diego MS Contest D1&amp;2 (2027-01-30) &middot; 2027-01-30 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS Orange County MS Contest D1&amp;2 (2027-02-27) &middot; 2027-02-27 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
-                popup_ad470bcb942659813d61e1ed2723b432.setContent(html_88611da0ddda8e3c890d6c34856d637f);
+                var html_e8f671b182298a2736af64e5a3ce2a64 = $(`<div id="html_e8f671b182298a2736af64e5a3ce2a64" style="width: 100.0%; height: 100.0%;"><b>Oceanside Pier</b><br>Both tools: 4 event(s)<ul style='padding-left:16px'><li>WSA Championship Tour: Oceanside Pier &middot; 2027-01-16 <span style='color:#666'>(WSA)</span></li><li>WSA Championship Tour: Oceanside Pier &middot; 2027-01-16 <span style='color:#666'>(WSA (SurfSignup))</span></li><li>SSS San Diego MS Contest D1&amp;2 (2027-01-30) &middot; 2027-01-30 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS Orange County MS Contest D1&amp;2 (2027-02-27) &middot; 2027-02-27 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
+                popup_3e5396bb63fb327c2d32c65af085bda0.setContent(html_e8f671b182298a2736af64e5a3ce2a64);
             
         
 
-        circle_marker_bd96a0585f048a4a5fa8364218be0a14.bindPopup(popup_ad470bcb942659813d61e1ed2723b432)
+        circle_marker_f6a2822e3ae76d86d6223b1b5812e7fd.bindPopup(popup_3e5396bb63fb327c2d32c65af085bda0)
         ;
 
         
     
     
-            circle_marker_bd96a0585f048a4a5fa8364218be0a14.bindTooltip(
+            circle_marker_f6a2822e3ae76d86d6223b1b5812e7fd.bindTooltip(
                 `<div>
                      Oceanside Pier: 4 (both tools)
                  </div>`,
@@ -772,30 +789,30 @@
             );
         
     
-            var circle_marker_4d62c4b7665dd77af193faf30b3d8306 = L.circleMarker(
+            var circle_marker_ed249d811321cc2490d2bae99ff6d48b = L.circleMarker(
                 [33.205, -117.394],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.8, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_59cd4356d5c3619b6cad0471ef7b4ed1 = L.popup({
+        var popup_bb4d7ecb19053b1cce42f4eb869d88d9 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_8c541bfb1e884f19329f1c91006111f4 = $(`<div id="html_8c541bfb1e884f19329f1c91006111f4" style="width: 100.0%; height: 100.0%;"><b>Oceanside South Jetty</b><br>Both tools: 4 event(s)<ul style='padding-left:16px'><li>SSS Orange County MS Contest D1&amp;2 (2026-12-12) &middot; 2026-12-12 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>WSA Championship Tour: Oceanside South Jetty &middot; 2027-03-13 <span style='color:#666'>(WSA)</span></li><li>WSA Championship Tour: Oceanside South Jetty &middot; 2027-03-13 <span style='color:#666'>(WSA (SurfSignup))</span></li><li>SSS High School State Championships &middot; 2027-03-20 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
-                popup_59cd4356d5c3619b6cad0471ef7b4ed1.setContent(html_8c541bfb1e884f19329f1c91006111f4);
+                var html_47e00a2a3b8f84e8bd68a04cbd46fbbf = $(`<div id="html_47e00a2a3b8f84e8bd68a04cbd46fbbf" style="width: 100.0%; height: 100.0%;"><b>Oceanside South Jetty</b><br>Both tools: 4 event(s)<ul style='padding-left:16px'><li>SSS Orange County MS Contest D1&amp;2 (2026-12-12) &middot; 2026-12-12 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>WSA Championship Tour: Oceanside South Jetty &middot; 2027-03-13 <span style='color:#666'>(WSA)</span></li><li>WSA Championship Tour: Oceanside South Jetty &middot; 2027-03-13 <span style='color:#666'>(WSA (SurfSignup))</span></li><li>SSS High School State Championships &middot; 2027-03-20 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
+                popup_bb4d7ecb19053b1cce42f4eb869d88d9.setContent(html_47e00a2a3b8f84e8bd68a04cbd46fbbf);
             
         
 
-        circle_marker_4d62c4b7665dd77af193faf30b3d8306.bindPopup(popup_59cd4356d5c3619b6cad0471ef7b4ed1)
+        circle_marker_ed249d811321cc2490d2bae99ff6d48b.bindPopup(popup_bb4d7ecb19053b1cce42f4eb869d88d9)
         ;
 
         
     
     
-            circle_marker_4d62c4b7665dd77af193faf30b3d8306.bindTooltip(
+            circle_marker_ed249d811321cc2490d2bae99ff6d48b.bindTooltip(
                 `<div>
                      Oceanside South Jetty: 4 (both tools)
                  </div>`,
@@ -805,30 +822,30 @@
             );
         
     
-            var circle_marker_6d43e986268fefd8c9a8125aa9bf0e9f = L.circleMarker(
+            var circle_marker_07fdb8e37cf34898b96b03756b714601 = L.circleMarker(
                 [29.085, -80.927],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_0bbb78dc2512f1ecf62b57c131b92e68 = L.popup({
+        var popup_5e1ebbd48eab95eb10f8efbfaf365b8d = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_e93d5d452c72427ddf7bbc02601574d4 = $(`<div id="html_e93d5d452c72427ddf7bbc02601574d4" style="width: 100.0%; height: 100.0%;"><b>Ponce Inlet, FL</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>Prime East Series Stop 3 &middot; 2027-01-30 <span style='color:#666'>(USA Surfing)</span></li></ul></div>`)[0];
-                popup_0bbb78dc2512f1ecf62b57c131b92e68.setContent(html_e93d5d452c72427ddf7bbc02601574d4);
+                var html_d75dfb3996218dc04e178d49a19526e2 = $(`<div id="html_d75dfb3996218dc04e178d49a19526e2" style="width: 100.0%; height: 100.0%;"><b>Ponce Inlet, FL</b><br>Both tools: 1 event(s)<ul style='padding-left:16px'><li>Prime East Series Stop 3 &middot; 2027-01-30 <span style='color:#666'>(USA Surfing)</span></li></ul></div>`)[0];
+                popup_5e1ebbd48eab95eb10f8efbfaf365b8d.setContent(html_d75dfb3996218dc04e178d49a19526e2);
             
         
 
-        circle_marker_6d43e986268fefd8c9a8125aa9bf0e9f.bindPopup(popup_0bbb78dc2512f1ecf62b57c131b92e68)
+        circle_marker_07fdb8e37cf34898b96b03756b714601.bindPopup(popup_5e1ebbd48eab95eb10f8efbfaf365b8d)
         ;
 
         
     
     
-            circle_marker_6d43e986268fefd8c9a8125aa9bf0e9f.bindTooltip(
+            circle_marker_07fdb8e37cf34898b96b03756b714601.bindTooltip(
                 `<div>
                      Ponce Inlet, FL: 1 (both tools)
                  </div>`,
@@ -838,30 +855,30 @@
             );
         
     
-            var circle_marker_c1d0e967ac740e8ad1de694d27eacd05 = L.circleMarker(
+            var circle_marker_26c99712ac81e51e7e6e458f128f482b = L.circleMarker(
                 [33.479, -117.723],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.621023553303061, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_c62256b22372729b5d0907b8278309c0 = L.popup({
+        var popup_7386e33dcf85d1ce6196417e2b502cce = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_c9cc1335866c175fdee3869f6d4fa19d = $(`<div id="html_c9cc1335866c175fdee3869f6d4fa19d" style="width: 100.0%; height: 100.0%;"><b>Salt Creek, Dana Point</b><br>Both tools: 3 event(s)<ul style='padding-left:16px'><li>WSA Championship Tour: Salt Creek, Dana Point &middot; 2027-04-10 <span style='color:#666'>(WSA)</span></li><li>WSA Championship Tour: Salt Creek, Dana Point &middot; 2027-04-10 <span style='color:#666'>(WSA (SurfSignup))</span></li><li>2027 NSSA National Interscholastic College, High School and Middle School Championships &middot; 2027-06-11 <span style='color:#666'>(NSSA)</span></li></ul></div>`)[0];
-                popup_c62256b22372729b5d0907b8278309c0.setContent(html_c9cc1335866c175fdee3869f6d4fa19d);
+                var html_3dc0d6de33c76eea12fb4257f1b3029e = $(`<div id="html_3dc0d6de33c76eea12fb4257f1b3029e" style="width: 100.0%; height: 100.0%;"><b>Salt Creek, Dana Point</b><br>Both tools: 3 event(s)<ul style='padding-left:16px'><li>WSA Championship Tour: Salt Creek, Dana Point &middot; 2027-04-10 <span style='color:#666'>(WSA)</span></li><li>WSA Championship Tour: Salt Creek, Dana Point &middot; 2027-04-10 <span style='color:#666'>(WSA (SurfSignup))</span></li><li>2027 NSSA National Interscholastic College, High School and Middle School Championships &middot; 2027-06-11 <span style='color:#666'>(NSSA)</span></li></ul></div>`)[0];
+                popup_7386e33dcf85d1ce6196417e2b502cce.setContent(html_3dc0d6de33c76eea12fb4257f1b3029e);
             
         
 
-        circle_marker_c1d0e967ac740e8ad1de694d27eacd05.bindPopup(popup_c62256b22372729b5d0907b8278309c0)
+        circle_marker_26c99712ac81e51e7e6e458f128f482b.bindPopup(popup_7386e33dcf85d1ce6196417e2b502cce)
         ;
 
         
     
     
-            circle_marker_c1d0e967ac740e8ad1de694d27eacd05.bindTooltip(
+            circle_marker_26c99712ac81e51e7e6e458f128f482b.bindTooltip(
                 `<div>
                      Salt Creek, Dana Point: 3 (both tools)
                  </div>`,
@@ -871,30 +888,30 @@
             );
         
     
-            var circle_marker_7b86b72e40b9cf45ee410ce28099717e = L.circleMarker(
+            var circle_marker_4320d62649dc93c0687afb32f1db501c = L.circleMarker(
                 [33.419, -117.62],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.22253967444162, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_14ae2d514570e2267b8a51a884de72ff = L.popup({
+        var popup_e30dd2ecda99ddda6958cc60b8502736 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_abf01ab7107486337a703be99e1c2108 = $(`<div id="html_abf01ab7107486337a703be99e1c2108" style="width: 100.0%; height: 100.0%;"><b>San Clemente Pier</b><br>Both tools: 2 event(s)<ul style='padding-left:16px'><li>SSS Orange County MS Contest D1&amp;2 (2027-01-23) &middot; 2027-01-23 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS Orange County HS Contest (2027-02-06) &middot; 2027-02-06 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
-                popup_14ae2d514570e2267b8a51a884de72ff.setContent(html_abf01ab7107486337a703be99e1c2108);
+                var html_ed83b24743460962660a7d037d60aa1a = $(`<div id="html_ed83b24743460962660a7d037d60aa1a" style="width: 100.0%; height: 100.0%;"><b>San Clemente Pier</b><br>Both tools: 2 event(s)<ul style='padding-left:16px'><li>SSS Orange County MS Contest D1&amp;2 (2027-01-23) &middot; 2027-01-23 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS Orange County HS Contest (2027-02-06) &middot; 2027-02-06 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
+                popup_e30dd2ecda99ddda6958cc60b8502736.setContent(html_ed83b24743460962660a7d037d60aa1a);
             
         
 
-        circle_marker_7b86b72e40b9cf45ee410ce28099717e.bindPopup(popup_14ae2d514570e2267b8a51a884de72ff)
+        circle_marker_4320d62649dc93c0687afb32f1db501c.bindPopup(popup_e30dd2ecda99ddda6958cc60b8502736)
         ;
 
         
     
     
-            circle_marker_7b86b72e40b9cf45ee410ce28099717e.bindTooltip(
+            circle_marker_4320d62649dc93c0687afb32f1db501c.bindTooltip(
                 `<div>
                      San Clemente Pier: 2 (both tools)
                  </div>`,
@@ -904,30 +921,30 @@
             );
         
     
-            var circle_marker_a5913fc0d3e75afd175ae9ea8c0aa91e = L.circleMarker(
+            var circle_marker_2c0f51c5ce743a3784c0e2456a7190d4 = L.circleMarker(
                 [33.018, -117.284],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.22253967444162, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_eeacb0d598663a4322f5c32342c0c3ef = L.popup({
+        var popup_b06f65070a2b3acaadc100da61f89df1 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_19f340865afa2aec71f7ec67322f41b7 = $(`<div id="html_19f340865afa2aec71f7ec67322f41b7" style="width: 100.0%; height: 100.0%;"><b>Seaside Reef, Cardiff</b><br>Both tools: 2 event(s)<ul style='padding-left:16px'><li>2027 NSSA College, High School, Middle School State Championships &middot; 2027-03-05 <span style='color:#666'>(NSSA)</span></li><li>2027 NSSA West Coast Open, Explorer and Airshow Championships &middot; 2027-05-20 <span style='color:#666'>(NSSA)</span></li></ul></div>`)[0];
-                popup_eeacb0d598663a4322f5c32342c0c3ef.setContent(html_19f340865afa2aec71f7ec67322f41b7);
+                var html_d88b15a47a7e43bc44ca70e0ddbf7f44 = $(`<div id="html_d88b15a47a7e43bc44ca70e0ddbf7f44" style="width: 100.0%; height: 100.0%;"><b>Seaside Reef, Cardiff</b><br>Both tools: 2 event(s)<ul style='padding-left:16px'><li>2027 NSSA College, High School, Middle School State Championships &middot; 2027-03-05 <span style='color:#666'>(NSSA)</span></li><li>2027 NSSA West Coast Open, Explorer and Airshow Championships &middot; 2027-05-20 <span style='color:#666'>(NSSA)</span></li></ul></div>`)[0];
+                popup_b06f65070a2b3acaadc100da61f89df1.setContent(html_d88b15a47a7e43bc44ca70e0ddbf7f44);
             
         
 
-        circle_marker_a5913fc0d3e75afd175ae9ea8c0aa91e.bindPopup(popup_eeacb0d598663a4322f5c32342c0c3ef)
+        circle_marker_2c0f51c5ce743a3784c0e2456a7190d4.bindPopup(popup_b06f65070a2b3acaadc100da61f89df1)
         ;
 
         
     
     
-            circle_marker_a5913fc0d3e75afd175ae9ea8c0aa91e.bindTooltip(
+            circle_marker_2c0f51c5ce743a3784c0e2456a7190d4.bindTooltip(
                 `<div>
                      Seaside Reef, Cardiff: 2 (both tools)
                  </div>`,
@@ -937,30 +954,30 @@
             );
         
     
-            var circle_marker_3c1d70aa72a15fc5f43d0d6be3dbf119 = L.circleMarker(
+            var circle_marker_bbeed1035de7c006e7191614e84f620d = L.circleMarker(
                 [33.088, -117.311],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.22253967444162, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_c0ca6bdd2ea2a861ec54d5c8e1fa66f4 = L.popup({
+        var popup_023d8cbf94b8ad2edf34a5743fa8f4af = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_9af117eaa222200937e5fa0db00a40c3 = $(`<div id="html_9af117eaa222200937e5fa0db00a40c3" style="width: 100.0%; height: 100.0%;"><b>South Ponto, Carlsbad</b><br>Both tools: 2 event(s)<ul style='padding-left:16px'><li>SSS San Diego HS Contest D3&amp;4 (2027-02-06) &middot; 2027-02-06 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS San Diego HS Contest D5 (2027-02-07) &middot; 2027-02-07 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
-                popup_c0ca6bdd2ea2a861ec54d5c8e1fa66f4.setContent(html_9af117eaa222200937e5fa0db00a40c3);
+                var html_2fa7c28d8d2d568406f7ac5dd77841d4 = $(`<div id="html_2fa7c28d8d2d568406f7ac5dd77841d4" style="width: 100.0%; height: 100.0%;"><b>South Ponto, Carlsbad</b><br>Both tools: 2 event(s)<ul style='padding-left:16px'><li>SSS San Diego HS Contest D3&amp;4 (2027-02-06) &middot; 2027-02-06 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS San Diego HS Contest D5 (2027-02-07) &middot; 2027-02-07 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
+                popup_023d8cbf94b8ad2edf34a5743fa8f4af.setContent(html_2fa7c28d8d2d568406f7ac5dd77841d4);
             
         
 
-        circle_marker_3c1d70aa72a15fc5f43d0d6be3dbf119.bindPopup(popup_c0ca6bdd2ea2a861ec54d5c8e1fa66f4)
+        circle_marker_bbeed1035de7c006e7191614e84f620d.bindPopup(popup_023d8cbf94b8ad2edf34a5743fa8f4af)
         ;
 
         
     
     
-            circle_marker_3c1d70aa72a15fc5f43d0d6be3dbf119.bindTooltip(
+            circle_marker_bbeed1035de7c006e7191614e84f620d.bindTooltip(
                 `<div>
                      South Ponto, Carlsbad: 2 (both tools)
                  </div>`,
@@ -970,30 +987,30 @@
             );
         
     
-            var circle_marker_543916bf83589b15e24605ef436d5b5a = L.circleMarker(
+            var circle_marker_2a32ded6eafc7a2ab9612528d4ea3d9e = L.circleMarker(
                 [33.413, -117.615],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.22253967444162, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_32f060ddea47605f6c5468a282c342ad = L.popup({
+        var popup_cda413b6d5988415ac8e5ffc9f30f125 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_945bc6675696e38931383c3cadd9d3dd = $(`<div id="html_945bc6675696e38931383c3cadd9d3dd" style="width: 100.0%; height: 100.0%;"><b>T-Street, San Clemente</b><br>Both tools: 2 event(s)<ul style='padding-left:16px'><li>WSA Championship Tour: T-Street, San Clemente &middot; 2026-12-05 <span style='color:#666'>(WSA)</span></li><li>WSA Championship Tour: T-Street, San Clemente &middot; 2026-12-05 <span style='color:#666'>(WSA (SurfSignup))</span></li></ul></div>`)[0];
-                popup_32f060ddea47605f6c5468a282c342ad.setContent(html_945bc6675696e38931383c3cadd9d3dd);
+                var html_cbc5d7ff05b159e238e1b0c39912d527 = $(`<div id="html_cbc5d7ff05b159e238e1b0c39912d527" style="width: 100.0%; height: 100.0%;"><b>T-Street, San Clemente</b><br>Both tools: 2 event(s)<ul style='padding-left:16px'><li>WSA Championship Tour: T-Street, San Clemente &middot; 2026-12-05 <span style='color:#666'>(WSA)</span></li><li>WSA Championship Tour: T-Street, San Clemente &middot; 2026-12-05 <span style='color:#666'>(WSA (SurfSignup))</span></li></ul></div>`)[0];
+                popup_cda413b6d5988415ac8e5ffc9f30f125.setContent(html_cbc5d7ff05b159e238e1b0c39912d527);
             
         
 
-        circle_marker_543916bf83589b15e24605ef436d5b5a.bindPopup(popup_32f060ddea47605f6c5468a282c342ad)
+        circle_marker_2a32ded6eafc7a2ab9612528d4ea3d9e.bindPopup(popup_cda413b6d5988415ac8e5ffc9f30f125)
         ;
 
         
     
     
-            circle_marker_543916bf83589b15e24605ef436d5b5a.bindTooltip(
+            circle_marker_2a32ded6eafc7a2ab9612528d4ea3d9e.bindTooltip(
                 `<div>
                      T-Street, San Clemente: 2 (both tools)
                  </div>`,
@@ -1003,30 +1020,30 @@
             );
         
     
-            var circle_marker_3b928703647db3ec39ebcd855558e591 = L.circleMarker(
+            var circle_marker_87f55846f1dbf7ce06b530b383e47036 = L.circleMarker(
                 [34.275, -119.292],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.22253967444162, "stroke": true, "weight": 1}
-            ).addTo(feature_group_640c6ed366c7a4c9977215a6caa286c9);
+            ).addTo(feature_group_4fcfac66a14c3cc5994fa0bd555aaa22);
         
     
-        var popup_e26879c1588f00f6b8f93aab025f9e1b = L.popup({
+        var popup_5fc5775687faf428300008ec78dd4e7b = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_4151755c21e4f5b811b6c6370ba26f28 = $(`<div id="html_4151755c21e4f5b811b6c6370ba26f28" style="width: 100.0%; height: 100.0%;"><b>Ventura Fairgrounds</b><br>Both tools: 2 event(s)<ul style='padding-left:16px'><li>SSS Los Angeles-Santa Barbara MS Contest D1&amp;2 (2026-12-12) &middot; 2026-12-12 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS Los Angeles-Santa Barbara HS Contest (2026-12-13) &middot; 2026-12-13 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
-                popup_e26879c1588f00f6b8f93aab025f9e1b.setContent(html_4151755c21e4f5b811b6c6370ba26f28);
+                var html_9e2c6ff1395c4042d4ac8a8063aa0274 = $(`<div id="html_9e2c6ff1395c4042d4ac8a8063aa0274" style="width: 100.0%; height: 100.0%;"><b>Ventura Fairgrounds</b><br>Both tools: 2 event(s)<ul style='padding-left:16px'><li>SSS Los Angeles-Santa Barbara MS Contest D1&amp;2 (2026-12-12) &middot; 2026-12-12 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>SSS Los Angeles-Santa Barbara HS Contest (2026-12-13) &middot; 2026-12-13 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
+                popup_5fc5775687faf428300008ec78dd4e7b.setContent(html_9e2c6ff1395c4042d4ac8a8063aa0274);
             
         
 
-        circle_marker_3b928703647db3ec39ebcd855558e591.bindPopup(popup_e26879c1588f00f6b8f93aab025f9e1b)
+        circle_marker_87f55846f1dbf7ce06b530b383e47036.bindPopup(popup_5fc5775687faf428300008ec78dd4e7b)
         ;
 
         
     
     
-            circle_marker_3b928703647db3ec39ebcd855558e591.bindTooltip(
+            circle_marker_87f55846f1dbf7ce06b530b383e47036.bindTooltip(
                 `<div>
                      Ventura Fairgrounds: 2 (both tools)
                  </div>`,
@@ -1036,39 +1053,39 @@
             );
         
     
-            feature_group_640c6ed366c7a4c9977215a6caa286c9.addTo(map_f9729c39524db68e4edb8d6a29643599);
+            feature_group_4fcfac66a14c3cc5994fa0bd555aaa22.addTo(map_e9e20d852644276277313f2439ec9661);
         
     
-            var feature_group_c00331a4e98970ff05325ef078274d49 = L.featureGroup(
+            var feature_group_47ae320ddf36c9c2117392a1488146c9 = L.featureGroup(
                 {
 }
             );
         
     
-            var circle_marker_23b67856158be3f409c1fecd6d063f50 = L.circleMarker(
+            var circle_marker_e7b5bfb5dcf1b94cf867c834f09c113b = L.circleMarker(
                 [21.482, -157.98],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#dd6b20", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.22253967444162, "stroke": true, "weight": 1}
-            ).addTo(feature_group_c00331a4e98970ff05325ef078274d49);
+            ).addTo(feature_group_47ae320ddf36c9c2117392a1488146c9);
         
     
-        var popup_1394c7e41f88be98f9de3246d405b3b6 = L.popup({
+        var popup_b005271a73585813f088bcc6d81e68aa = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_83f7128fd631b5ad527bed090c2f7840 = $(`<div id="html_83f7128fd631b5ad527bed090c2f7840" style="width: 100.0%; height: 100.0%;"><b>Oahu, HI (island-level, exact break not listed)</b><br>Hand-written scrapers only: 2 event(s)<ul style='padding-left:16px'><li>Lexus Pipe Masters - Trials &middot; 2026-12-08 <span style='color:#666'>(WSL)</span></li><li>Lexus Pipe Masters &middot; 2026-12-08 <span style='color:#666'>(WSL)</span></li></ul></div>`)[0];
-                popup_1394c7e41f88be98f9de3246d405b3b6.setContent(html_83f7128fd631b5ad527bed090c2f7840);
+                var html_12edfb608bb8b8a39f32e2c1788aee9e = $(`<div id="html_12edfb608bb8b8a39f32e2c1788aee9e" style="width: 100.0%; height: 100.0%;"><b>Oahu, HI (island-level, exact break not listed)</b><br>Hand-written scrapers only: 2 event(s)<ul style='padding-left:16px'><li>Lexus Pipe Masters - Trials &middot; 2026-12-08 <span style='color:#666'>(WSL)</span></li><li>Lexus Pipe Masters &middot; 2026-12-08 <span style='color:#666'>(WSL)</span></li></ul></div>`)[0];
+                popup_b005271a73585813f088bcc6d81e68aa.setContent(html_12edfb608bb8b8a39f32e2c1788aee9e);
             
         
 
-        circle_marker_23b67856158be3f409c1fecd6d063f50.bindPopup(popup_1394c7e41f88be98f9de3246d405b3b6)
+        circle_marker_e7b5bfb5dcf1b94cf867c834f09c113b.bindPopup(popup_b005271a73585813f088bcc6d81e68aa)
         ;
 
         
     
     
-            circle_marker_23b67856158be3f409c1fecd6d063f50.bindTooltip(
+            circle_marker_e7b5bfb5dcf1b94cf867c834f09c113b.bindTooltip(
                 `<div>
                      Oahu, HI (island-level, exact break not listed): 2 (hand-written scrapers only)
                  </div>`,
@@ -1078,30 +1095,30 @@
             );
         
     
-            var circle_marker_e48a917838faef15f9ffd9c5c53095f9 = L.circleMarker(
+            var circle_marker_24a9b6b3bea409818a93f7ea31695267 = L.circleMarker(
                 [33.2055, -117.386],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#dd6b20", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 1}
-            ).addTo(feature_group_c00331a4e98970ff05325ef078274d49);
+            ).addTo(feature_group_47ae320ddf36c9c2117392a1488146c9);
         
     
-        var popup_83abe6a63eef962890b0155ec90a2c5c = L.popup({
+        var popup_00632344e81db3aac8c190d5e4de420b = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_71d4c2397e475050efec433b36f7f5ed = $(`<div id="html_71d4c2397e475050efec433b36f7f5ed" style="width: 100.0%; height: 100.0%;"><b>Oceanside Pier</b><br>Hand-written scrapers only: 1 event(s)<ul style='padding-left:16px'><li>SSS San Diego HS Contest D1&amp;2 (2027-02-28) &middot; 2027-02-28 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
-                popup_83abe6a63eef962890b0155ec90a2c5c.setContent(html_71d4c2397e475050efec433b36f7f5ed);
+                var html_b931ada90dbb9b37fa2c7eecf87cdf92 = $(`<div id="html_b931ada90dbb9b37fa2c7eecf87cdf92" style="width: 100.0%; height: 100.0%;"><b>Oceanside Pier</b><br>Hand-written scrapers only: 1 event(s)<ul style='padding-left:16px'><li>SSS San Diego HS Contest D1&amp;2 (2027-02-28) &middot; 2027-02-28 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
+                popup_00632344e81db3aac8c190d5e4de420b.setContent(html_b931ada90dbb9b37fa2c7eecf87cdf92);
             
         
 
-        circle_marker_e48a917838faef15f9ffd9c5c53095f9.bindPopup(popup_83abe6a63eef962890b0155ec90a2c5c)
+        circle_marker_24a9b6b3bea409818a93f7ea31695267.bindPopup(popup_00632344e81db3aac8c190d5e4de420b)
         ;
 
         
     
     
-            circle_marker_e48a917838faef15f9ffd9c5c53095f9.bindTooltip(
+            circle_marker_24a9b6b3bea409818a93f7ea31695267.bindTooltip(
                 `<div>
                      Oceanside Pier: 1 (hand-written scrapers only)
                  </div>`,
@@ -1111,30 +1128,30 @@
             );
         
     
-            var circle_marker_9e41e3817ee08137c6c8b46a9f6bf883 = L.circleMarker(
+            var circle_marker_63af1a181c9497fc11aec46fa0f949a9 = L.circleMarker(
                 [33.217, -117.394],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#dd6b20", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 1}
-            ).addTo(feature_group_c00331a4e98970ff05325ef078274d49);
+            ).addTo(feature_group_47ae320ddf36c9c2117392a1488146c9);
         
     
-        var popup_2e6afc997e8855d8266a681c0e60c25d = L.popup({
+        var popup_906ca9d64768fadf4724a4cc97928547 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_4275b5c8579960f189220ee749f8e62f = $(`<div id="html_4275b5c8579960f189220ee749f8e62f" style="width: 100.0%; height: 100.0%;"><b>Oceanside South Jetty</b><br>Hand-written scrapers only: 1 event(s)<ul style='padding-left:16px'><li>SSS San Diego HS Contest D1&amp;2 (2026-12-13) &middot; 2026-12-13 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
-                popup_2e6afc997e8855d8266a681c0e60c25d.setContent(html_4275b5c8579960f189220ee749f8e62f);
+                var html_7c6bec60cfef19a52d32fa9ea3b3c0e9 = $(`<div id="html_7c6bec60cfef19a52d32fa9ea3b3c0e9" style="width: 100.0%; height: 100.0%;"><b>Oceanside South Jetty</b><br>Hand-written scrapers only: 1 event(s)<ul style='padding-left:16px'><li>SSS San Diego HS Contest D1&amp;2 (2026-12-13) &middot; 2026-12-13 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
+                popup_906ca9d64768fadf4724a4cc97928547.setContent(html_7c6bec60cfef19a52d32fa9ea3b3c0e9);
             
         
 
-        circle_marker_9e41e3817ee08137c6c8b46a9f6bf883.bindPopup(popup_2e6afc997e8855d8266a681c0e60c25d)
+        circle_marker_63af1a181c9497fc11aec46fa0f949a9.bindPopup(popup_906ca9d64768fadf4724a4cc97928547)
         ;
 
         
     
     
-            circle_marker_9e41e3817ee08137c6c8b46a9f6bf883.bindTooltip(
+            circle_marker_63af1a181c9497fc11aec46fa0f949a9.bindTooltip(
                 `<div>
                      Oceanside South Jetty: 1 (hand-written scrapers only)
                  </div>`,
@@ -1144,30 +1161,30 @@
             );
         
     
-            var circle_marker_db267790a08906c59e4e33aee07c2a01 = L.circleMarker(
+            var circle_marker_f8ec4c2f7443a9d2f65439faa181cd42 = L.circleMarker(
                 [34.287, -119.292],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#dd6b20", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 1}
-            ).addTo(feature_group_c00331a4e98970ff05325ef078274d49);
+            ).addTo(feature_group_47ae320ddf36c9c2117392a1488146c9);
         
     
-        var popup_034f714daaa2609e0b238012b9880b51 = L.popup({
+        var popup_200a7b96839d5f41afe30247ffbf58a8 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_207fa03dca87e098022515aa047655c8 = $(`<div id="html_207fa03dca87e098022515aa047655c8" style="width: 100.0%; height: 100.0%;"><b>Ventura Fairgrounds</b><br>Hand-written scrapers only: 1 event(s)<ul style='padding-left:16px'><li>SSS Ventura-Morro Bay HS Contest (2027-01-24) &middot; 2027-01-24 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
-                popup_034f714daaa2609e0b238012b9880b51.setContent(html_207fa03dca87e098022515aa047655c8);
+                var html_0ff9340375b6c8496bfba3d630ae7321 = $(`<div id="html_0ff9340375b6c8496bfba3d630ae7321" style="width: 100.0%; height: 100.0%;"><b>Ventura Fairgrounds</b><br>Hand-written scrapers only: 1 event(s)<ul style='padding-left:16px'><li>SSS Ventura-Morro Bay HS Contest (2027-01-24) &middot; 2027-01-24 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
+                popup_200a7b96839d5f41afe30247ffbf58a8.setContent(html_0ff9340375b6c8496bfba3d630ae7321);
             
         
 
-        circle_marker_db267790a08906c59e4e33aee07c2a01.bindPopup(popup_034f714daaa2609e0b238012b9880b51)
+        circle_marker_f8ec4c2f7443a9d2f65439faa181cd42.bindPopup(popup_200a7b96839d5f41afe30247ffbf58a8)
         ;
 
         
     
     
-            circle_marker_db267790a08906c59e4e33aee07c2a01.bindTooltip(
+            circle_marker_f8ec4c2f7443a9d2f65439faa181cd42.bindTooltip(
                 `<div>
                      Ventura Fairgrounds: 1 (hand-written scrapers only)
                  </div>`,
@@ -1177,39 +1194,39 @@
             );
         
     
-            feature_group_c00331a4e98970ff05325ef078274d49.addTo(map_f9729c39524db68e4edb8d6a29643599);
+            feature_group_47ae320ddf36c9c2117392a1488146c9.addTo(map_e9e20d852644276277313f2439ec9661);
         
     
-            var feature_group_fe378884b5556ed6c4ebb3e8681b6706 = L.featureGroup(
+            var feature_group_0b4eb66fcf75f002935ffba7951b321e = L.featureGroup(
                 {
 }
             );
         
     
-            var circle_marker_2c492d7ea23e523b3eea6a4457d22285 = L.circleMarker(
+            var circle_marker_2b312009be15f2994132db71b5e1f726 = L.circleMarker(
                 [33.6436, -118.0031],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 1}
-            ).addTo(feature_group_fe378884b5556ed6c4ebb3e8681b6706);
+            ).addTo(feature_group_0b4eb66fcf75f002935ffba7951b321e);
         
     
-        var popup_bf43d8065e65fdc582e55648ed82be14 = L.popup({
+        var popup_bed6535b5b6a002b8098ff2e0701d6ca = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_8e41e24a1215e2b161edb2093631a6a4 = $(`<div id="html_8e41e24a1215e2b161edb2093631a6a4" style="width: 100.0%; height: 100.0%;"><b>Huntington Beach Pier</b><br>Firecrawl only: 1 event(s)<ul style='padding-left:16px'><li>2027 NSSA National Airshow Championships &middot; 2027-06-29 <span style='color:#666'>(NSSA)</span></li></ul></div>`)[0];
-                popup_bf43d8065e65fdc582e55648ed82be14.setContent(html_8e41e24a1215e2b161edb2093631a6a4);
+                var html_fb00d9d60ddc4ace5d783ae04d241747 = $(`<div id="html_fb00d9d60ddc4ace5d783ae04d241747" style="width: 100.0%; height: 100.0%;"><b>Huntington Beach Pier</b><br>Firecrawl only: 1 event(s)<ul style='padding-left:16px'><li>2027 NSSA National Airshow Championships &middot; 2027-06-29 <span style='color:#666'>(NSSA)</span></li></ul></div>`)[0];
+                popup_bed6535b5b6a002b8098ff2e0701d6ca.setContent(html_fb00d9d60ddc4ace5d783ae04d241747);
             
         
 
-        circle_marker_2c492d7ea23e523b3eea6a4457d22285.bindPopup(popup_bf43d8065e65fdc582e55648ed82be14)
+        circle_marker_2b312009be15f2994132db71b5e1f726.bindPopup(popup_bed6535b5b6a002b8098ff2e0701d6ca)
         ;
 
         
     
     
-            circle_marker_2c492d7ea23e523b3eea6a4457d22285.bindTooltip(
+            circle_marker_2b312009be15f2994132db71b5e1f726.bindTooltip(
                 `<div>
                      Huntington Beach Pier: 1 (firecrawl only)
                  </div>`,
@@ -1219,30 +1236,30 @@
             );
         
     
-            var circle_marker_10b6d2f90f778aec1ac140f8c20a2171 = L.circleMarker(
+            var circle_marker_f99e3cfe6b122b5b442f1a3160a8b260 = L.circleMarker(
                 [13.481, -89.383],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 1}
-            ).addTo(feature_group_fe378884b5556ed6c4ebb3e8681b6706);
+            ).addTo(feature_group_0b4eb66fcf75f002935ffba7951b321e);
         
     
-        var popup_8306fe2d18fa80687eec6ecd993e6498 = L.popup({
+        var popup_2271caa334f80cd049625cec54429474 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_b000eda54b2e6d61a5977cb6fd3693c7 = $(`<div id="html_b000eda54b2e6d61a5977cb6fd3693c7" style="width: 100.0%; height: 100.0%;"><b>La Bocana &amp; El Sunzal, El Salvador</b><br>Firecrawl only: 1 event(s)<ul style='padding-left:16px'><li>World Surfing Games &middot; 2027-05-22 <span style='color:#666'>(USA Surfing)</span></li></ul></div>`)[0];
-                popup_8306fe2d18fa80687eec6ecd993e6498.setContent(html_b000eda54b2e6d61a5977cb6fd3693c7);
+                var html_50793e57c1b28d2eaa09d2dbbf32cdb8 = $(`<div id="html_50793e57c1b28d2eaa09d2dbbf32cdb8" style="width: 100.0%; height: 100.0%;"><b>La Bocana &amp; El Sunzal, El Salvador</b><br>Firecrawl only: 1 event(s)<ul style='padding-left:16px'><li>World Surfing Games &middot; 2027-05-22 <span style='color:#666'>(USA Surfing)</span></li></ul></div>`)[0];
+                popup_2271caa334f80cd049625cec54429474.setContent(html_50793e57c1b28d2eaa09d2dbbf32cdb8);
             
         
 
-        circle_marker_10b6d2f90f778aec1ac140f8c20a2171.bindPopup(popup_8306fe2d18fa80687eec6ecd993e6498)
+        circle_marker_f99e3cfe6b122b5b442f1a3160a8b260.bindPopup(popup_2271caa334f80cd049625cec54429474)
         ;
 
         
     
     
-            circle_marker_10b6d2f90f778aec1ac140f8c20a2171.bindTooltip(
+            circle_marker_f99e3cfe6b122b5b442f1a3160a8b260.bindTooltip(
                 `<div>
                      La Bocana & El Sunzal, El Salvador: 1 (firecrawl only)
                  </div>`,
@@ -1252,30 +1269,30 @@
             );
         
     
-            var circle_marker_cf1baed654ab48660d6541c936f912bc = L.circleMarker(
+            var circle_marker_1cbb7f4016bfef9fcab0a2536bf53164 = L.circleMarker(
                 [33.1815, -117.386],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 1}
-            ).addTo(feature_group_fe378884b5556ed6c4ebb3e8681b6706);
+            ).addTo(feature_group_0b4eb66fcf75f002935ffba7951b321e);
         
     
-        var popup_47149dbcffdd6047a0f8a0acdcb5bc20 = L.popup({
+        var popup_db3e680399fbda5c5959a1f6569be7a6 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_f0453cc64eb948a2da5bf754042e182c = $(`<div id="html_f0453cc64eb948a2da5bf754042e182c" style="width: 100.0%; height: 100.0%;"><b>Oceanside Pier</b><br>Firecrawl only: 1 event(s)<ul style='padding-left:16px'><li>San Diego Middle School Divisions 1 &amp; 2 Contest #4 &middot; 2027-01-31 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
-                popup_47149dbcffdd6047a0f8a0acdcb5bc20.setContent(html_f0453cc64eb948a2da5bf754042e182c);
+                var html_1bc6c3510cb94aa36147efa492965fdb = $(`<div id="html_1bc6c3510cb94aa36147efa492965fdb" style="width: 100.0%; height: 100.0%;"><b>Oceanside Pier</b><br>Firecrawl only: 1 event(s)<ul style='padding-left:16px'><li>San Diego Middle School Divisions 1 &amp; 2 Contest #4 &middot; 2027-01-31 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
+                popup_db3e680399fbda5c5959a1f6569be7a6.setContent(html_1bc6c3510cb94aa36147efa492965fdb);
             
         
 
-        circle_marker_cf1baed654ab48660d6541c936f912bc.bindPopup(popup_47149dbcffdd6047a0f8a0acdcb5bc20)
+        circle_marker_1cbb7f4016bfef9fcab0a2536bf53164.bindPopup(popup_db3e680399fbda5c5959a1f6569be7a6)
         ;
 
         
     
     
-            circle_marker_cf1baed654ab48660d6541c936f912bc.bindTooltip(
+            circle_marker_1cbb7f4016bfef9fcab0a2536bf53164.bindTooltip(
                 `<div>
                      Oceanside Pier: 1 (firecrawl only)
                  </div>`,
@@ -1285,30 +1302,30 @@
             );
         
     
-            var circle_marker_ef80534518cf47a50de96a4437fcdeb2 = L.circleMarker(
+            var circle_marker_d05fd24e5e716db7827670d445648397 = L.circleMarker(
                 [33.193, -117.394],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.22253967444162, "stroke": true, "weight": 1}
-            ).addTo(feature_group_fe378884b5556ed6c4ebb3e8681b6706);
+            ).addTo(feature_group_0b4eb66fcf75f002935ffba7951b321e);
         
     
-        var popup_45c3dead1c2f2f3d9a2912c8ec9b9a5e = L.popup({
+        var popup_2bf007c40e711a1319fffae5eb82c536 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_78d06f276ae8db343050c1f790a7d243 = $(`<div id="html_78d06f276ae8db343050c1f790a7d243" style="width: 100.0%; height: 100.0%;"><b>Oceanside South Jetty</b><br>Firecrawl only: 2 event(s)<ul style='padding-left:16px'><li>2027 High School State Championship - Team Championships – Inland Section &middot; 2027-03-21 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>2027 High School State Championship - Individual Championships &middot; 2027-03-22 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
-                popup_45c3dead1c2f2f3d9a2912c8ec9b9a5e.setContent(html_78d06f276ae8db343050c1f790a7d243);
+                var html_255f6babcfc3e2f1fdfe6d30a88fd6c8 = $(`<div id="html_255f6babcfc3e2f1fdfe6d30a88fd6c8" style="width: 100.0%; height: 100.0%;"><b>Oceanside South Jetty</b><br>Firecrawl only: 2 event(s)<ul style='padding-left:16px'><li>2027 High School State Championship - Team Championships – Inland Section &middot; 2027-03-21 <span style='color:#666'>(Scholastic Surf Series)</span></li><li>2027 High School State Championship - Individual Championships &middot; 2027-03-22 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
+                popup_2bf007c40e711a1319fffae5eb82c536.setContent(html_255f6babcfc3e2f1fdfe6d30a88fd6c8);
             
         
 
-        circle_marker_ef80534518cf47a50de96a4437fcdeb2.bindPopup(popup_45c3dead1c2f2f3d9a2912c8ec9b9a5e)
+        circle_marker_d05fd24e5e716db7827670d445648397.bindPopup(popup_2bf007c40e711a1319fffae5eb82c536)
         ;
 
         
     
     
-            circle_marker_ef80534518cf47a50de96a4437fcdeb2.bindTooltip(
+            circle_marker_d05fd24e5e716db7827670d445648397.bindTooltip(
                 `<div>
                      Oceanside South Jetty: 2 (firecrawl only)
                  </div>`,
@@ -1318,30 +1335,30 @@
             );
         
     
-            var circle_marker_1e2e21816829b7f2fc214aba09e06d72 = L.circleMarker(
+            var circle_marker_55959e61ca047de1f226bf27ace7c698 = L.circleMarker(
                 [33.407, -117.62],
                 {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 1}
-            ).addTo(feature_group_fe378884b5556ed6c4ebb3e8681b6706);
+            ).addTo(feature_group_0b4eb66fcf75f002935ffba7951b321e);
         
     
-        var popup_2f85120354bf064eb902d5f639e39b58 = L.popup({
+        var popup_0d70ab0a462b41509a7997a56c932b40 = L.popup({
   "maxWidth": 380,
 });
 
         
             
-                var html_6cdf2b3ecd2d13db956c7e65c34d1c88 = $(`<div id="html_6cdf2b3ecd2d13db956c7e65c34d1c88" style="width: 100.0%; height: 100.0%;"><b>San Clemente Pier</b><br>Firecrawl only: 1 event(s)<ul style='padding-left:16px'><li>Orange County High School Contest - San Clemente Pier &middot; 2027-01-30 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
-                popup_2f85120354bf064eb902d5f639e39b58.setContent(html_6cdf2b3ecd2d13db956c7e65c34d1c88);
+                var html_8e33da3b6c5d6c2f860dee6528b6592b = $(`<div id="html_8e33da3b6c5d6c2f860dee6528b6592b" style="width: 100.0%; height: 100.0%;"><b>San Clemente Pier</b><br>Firecrawl only: 1 event(s)<ul style='padding-left:16px'><li>Orange County High School Contest - San Clemente Pier &middot; 2027-01-30 <span style='color:#666'>(Scholastic Surf Series)</span></li></ul></div>`)[0];
+                popup_0d70ab0a462b41509a7997a56c932b40.setContent(html_8e33da3b6c5d6c2f860dee6528b6592b);
             
         
 
-        circle_marker_1e2e21816829b7f2fc214aba09e06d72.bindPopup(popup_2f85120354bf064eb902d5f639e39b58)
+        circle_marker_55959e61ca047de1f226bf27ace7c698.bindPopup(popup_0d70ab0a462b41509a7997a56c932b40)
         ;
 
         
     
     
-            circle_marker_1e2e21816829b7f2fc214aba09e06d72.bindTooltip(
+            circle_marker_55959e61ca047de1f226bf27ace7c698.bindTooltip(
                 `<div>
                      San Clemente Pier: 1 (firecrawl only)
                  </div>`,
@@ -1351,28 +1368,29 @@
             );
         
     
-            feature_group_fe378884b5556ed6c4ebb3e8681b6706.addTo(map_f9729c39524db68e4edb8d6a29643599);
+            feature_group_0b4eb66fcf75f002935ffba7951b321e.addTo(map_e9e20d852644276277313f2439ec9661);
         
     
-            var layer_control_b7cfd19dafe5926c6d0dfd807cd83f28_layers = {
+            var layer_control_fdfc6e9ec3a9cdde0dd269c9a1607132_layers = {
                 base_layers : {
-                    "openstreetmap" : tile_layer_1c88c4c7689649bb8627dfb087f1b8d1,
+                    "Light gray map" : tile_layer_64a2c8b817bef4d18f9e54472c481d30,
+                    "Satellite" : tile_layer_43acce1e1a97c25e155d1febd0631ba5,
                 },
                 overlays :  {
-                    "Both tools (47)" : feature_group_640c6ed366c7a4c9977215a6caa286c9,
-                    "Hand-written scrapers only (5)" : feature_group_c00331a4e98970ff05325ef078274d49,
-                    "Firecrawl only (6)" : feature_group_fe378884b5556ed6c4ebb3e8681b6706,
+                    "Both tools (47)" : feature_group_4fcfac66a14c3cc5994fa0bd555aaa22,
+                    "Hand-written scrapers only (5)" : feature_group_47ae320ddf36c9c2117392a1488146c9,
+                    "Firecrawl only (6)" : feature_group_0b4eb66fcf75f002935ffba7951b321e,
                 },
             };
-            let layer_control_b7cfd19dafe5926c6d0dfd807cd83f28 = L.control.layers(
-                layer_control_b7cfd19dafe5926c6d0dfd807cd83f28_layers.base_layers,
-                layer_control_b7cfd19dafe5926c6d0dfd807cd83f28_layers.overlays,
+            let layer_control_fdfc6e9ec3a9cdde0dd269c9a1607132 = L.control.layers(
+                layer_control_fdfc6e9ec3a9cdde0dd269c9a1607132_layers.base_layers,
+                layer_control_fdfc6e9ec3a9cdde0dd269c9a1607132_layers.overlays,
                 {
   "position": "topright",
   "collapsed": false,
   "autoZIndex": true,
 }
-            ).addTo(map_f9729c39524db68e4edb8d6a29643599);
+            ).addTo(map_e9e20d852644276277313f2439ec9661);
 
         
 </script>

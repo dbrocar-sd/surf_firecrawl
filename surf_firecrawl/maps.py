@@ -85,7 +85,16 @@ def by_area(events: pd.DataFrame) -> pd.DataFrame:
 def interactive_map(events: pd.DataFrame, title: str = "Surf contests found by each tool"):
     import folium
 
-    fmap = folium.Map(location=[33.35, -117.75], zoom_start=8, control_scale=True)
+    # Esri basemaps: no API key, and they load when the HTML file is opened straight from disk
+    # (OpenStreetMap's own tile servers refuse requests from local files).
+    fmap = folium.Map(location=[33.35, -117.75], zoom_start=8, control_scale=True, tiles=None)
+    esri = "https://server.arcgisonline.com/ArcGIS/rest/services/{}/MapServer/tile/{{z}}/{{y}}/{{x}}"
+    folium.TileLayer(esri.format("Canvas/World_Light_Gray_Base"), name="Light gray map",
+                     attr="Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors",
+                     max_zoom=16).add_to(fmap)
+    folium.TileLayer(esri.format("World_Imagery"), name="Satellite",
+                     attr="Tiles &copy; Esri &mdash; Source: Esri, Maxar, Earthstar Geographics", max_zoom=18,
+                     show=False).add_to(fmap)
     mapped = events.dropna(subset=["lat"])
     for found, (label, color) in FOUND_BY.items():
         layer = folium.FeatureGroup(name=f"{label} ({(events.found_by == found).sum()})")
